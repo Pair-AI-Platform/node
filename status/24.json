@@ -1,8 +1,8 @@
 {
   "family": "24",
-  "release": "24.22.3-20261201.502",
+  "release": "24.22.3-20261201.507",
   "node": "24.22.3",
-  "digest": "sha256:5f88f4e3d0dc795b90bce300c973bd4c82d2379092d71a3277b0c7f721352d9a",
+  "digest": "sha256:b114cea69c721dd3ef894134fc93e59df4f20638281e425eceabfe54b67e150e",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,11 +53,11 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 58492707,
-      "installed": 153971939
+      "compressed": 58438256,
+      "installed": 153980131
     },
     "aarch64": {
-      "compressed": 55676277,
+      "compressed": 55679979,
       "installed": 148963588
     }
   },
@@ -68,7 +68,7 @@
     "libstdc++ 16.2.0-r5",
     "libuv 1.53.0-r1",
     "nodejs-24 24.22.3-r2",
-    "openssl-4.0-libcrypto 4.0.3-r8",
-    "openssl-4.0-libssl 4.0.3-r8"
+    "openssl-4.0-libcrypto 4.0.4-r0",
+    "openssl-4.0-libssl 4.0.4-r0"
   ]
 }

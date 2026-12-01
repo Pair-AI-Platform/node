@@ -1,8 +1,8 @@
 {
   "family": "22-dev",
-  "release": "22.23.5-dev-20261201.505",
+  "release": "22.23.5-dev-20261201.507",
   "node": "22.23.5",
-  "digest": "sha256:d3919a12bf83bdfd32434c3bf276e945510bf4807ce4ad5dca342adc2ff55a4d",
+  "digest": "sha256:c0d08c7c2b69a52c8791b1acffc2f5da9431c29c3ccd33cff24cb0894140b872",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,11 +53,11 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 298288742,
-      "installed": 831011750
+      "compressed": 298352554,
+      "installed": 831028304
     },
     "aarch64": {
-      "compressed": 283319702,
+      "compressed": 283312509,
       "installed": 885126688
     }
   },
@@ -70,8 +70,8 @@
     "libstdc++-dev 16.2.0-r5",
     "nodejs-22-upstream 22.23.5-r0",
     "npm 12.0.2-r0",
-    "openssl-4.0-libcrypto 4.0.3-r8",
-    "openssl-4.0-libssl 4.0.3-r8",
+    "openssl-4.0-libcrypto 4.0.4-r0",
+    "openssl-4.0-libssl 4.0.4-r0",
     "pnpm-11.8 11.8.0-r6",
     "yarn 1.22.22-r9"
   ]
