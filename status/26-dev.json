@@ -1,8 +1,8 @@
 {
   "family": "26-dev",
-  "release": "26.14.0-dev-20261202.512",
+  "release": "26.14.0-dev-20261203.530",
   "node": "26.14.0",
-  "digest": "sha256:e0ffa3fe6cfde0725b33267584e8b269ad25fbaae3aab11a41d22fa888bc3804",
+  "digest": "sha256:15d8e3cd358f368f57734d0281578ac8a9b22893defcd830ccfd162c87985a6a",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,16 +53,16 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 291806774,
-      "installed": 784577467
+      "compressed": 291926938,
+      "installed": 784566219
     },
     "aarch64": {
-      "compressed": 275560107,
-      "installed": 839595914
+      "compressed": 275592043,
+      "installed": 839584666
     }
   },
   "key_packages": [
-    "ca-certificates-bundle 20261020-r1",
+    "ca-certificates-bundle 20261118-r0",
     "glibc-2.44 2.44-r31",
     "glibc-2.44-dev 2.44-r31",
     "glibc-2.44-iconv-common 2.44-r31",
