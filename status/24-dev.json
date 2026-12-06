@@ -1,8 +1,8 @@
 {
   "family": "24-dev",
-  "release": "24.22.3-dev-20261205.554",
+  "release": "24.22.3-dev-20261206.570",
   "node": "24.22.3",
-  "digest": "sha256:3c532d226d61d13b2ea8588a34b291438141a4cb8a5dac4918bcadcc48134536",
+  "digest": "sha256:d1dd27b2661ad1fb0c1ceb89e348b21f569d00c2824c0245f7af68ff179ada9f",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,11 +53,11 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 288047578,
+      "compressed": 288047593,
       "installed": 774481697
     },
     "aarch64": {
-      "compressed": 271863663,
+      "compressed": 271863694,
       "installed": 826999272
     }
   },
