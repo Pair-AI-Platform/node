@@ -1,8 +1,8 @@
 {
   "family": "24-dev",
-  "release": "24.22.3-dev-20261206.572",
+  "release": "24.22.3-dev-20261207.587",
   "node": "24.22.3",
-  "digest": "sha256:44ff8082623634d7681204d6bf735b84630bfc65cb92e40b0b2f03082eb68122",
+  "digest": "sha256:5cbfd1acd5dc8fae0becde04d1b86aca5365ee76867fa7017b312840eafcf4cf",
   "stig": {
     "x86_64": {
       "counts": {
@@ -26,7 +26,7 @@
   "vulnerabilities": {
     "x86_64": {
       "Critical": 0,
-      "High": 47,
+      "High": 46,
       "Medium": 27,
       "Low": 3,
       "Negligible": 1,
@@ -34,7 +34,7 @@
     },
     "aarch64": {
       "Critical": 0,
-      "High": 47,
+      "High": 46,
       "Medium": 27,
       "Low": 3,
       "Negligible": 1,
@@ -53,12 +53,12 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 288033571,
-      "installed": 774491968
+      "compressed": 288159793,
+      "installed": 774534521
     },
     "aarch64": {
-      "compressed": 271772542,
-      "installed": 827001081
+      "compressed": 271785830,
+      "installed": 827052096
     }
   },
   "key_packages": [
