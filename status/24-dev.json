@@ -1,8 +1,8 @@
 {
   "family": "24-dev",
-  "release": "24.22.3-dev-20261208.595",
+  "release": "24.22.3-dev-20261208.605",
   "node": "24.22.3",
-  "digest": "sha256:c00061779c23ce14e8cda43056436340fd0a759e5a53d82def161049ec3b12e9",
+  "digest": "sha256:6470b8c821be1e6376ad59e8b79157a35990955c73dce6c390959b4ac2d0514e",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,12 +53,12 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 288161833,
-      "installed": 774568714
+      "compressed": 288327638,
+      "installed": 775184954
     },
     "aarch64": {
-      "compressed": 271843638,
-      "installed": 827119048
+      "compressed": 271871078,
+      "installed": 827621088
     }
   },
   "key_packages": [
@@ -66,7 +66,7 @@
     "glibc-2.44 2.44-r32",
     "glibc-2.44-dev 2.44-r32",
     "glibc-2.44-iconv-common 2.44-r32",
-    "libicu79 79.1-r2",
+    "libicu79 79.1-r3",
     "libstdc++ 16.2.0-r5",
     "libstdc++-dev 16.2.0-r5",
     "libuv 1.53.0-r1",
