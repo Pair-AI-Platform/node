@@ -1,8 +1,8 @@
 {
   "family": "22-dev",
-  "release": "22.24.0-dev-20261210.633",
+  "release": "22.24.0-dev-20261210.638",
   "node": "22.24.0",
-  "digest": "sha256:918b037a9a385f911d209a825ab6c61e8c2053dce9e084b034774c52fae12c91",
+  "digest": "sha256:e5881597754145f1de73123edf1255bd927d0810da9a170a03bc7293f18eabc0",
   "stig": {
     "x86_64": {
       "counts": {
@@ -43,22 +43,22 @@
   },
   "sbom": {
     "x86_64": {
-      "packages": 77,
-      "spdx_packages": 510
+      "packages": 78,
+      "spdx_packages": 514
     },
     "aarch64": {
-      "packages": 77,
-      "spdx_packages": 510
+      "packages": 78,
+      "spdx_packages": 514
     }
   },
   "size": {
     "x86_64": {
-      "compressed": 298579616,
-      "installed": 831446128
+      "compressed": 298619378,
+      "installed": 831450903
     },
     "aarch64": {
-      "compressed": 283543921,
-      "installed": 885552222
+      "compressed": 283577106,
+      "installed": 885557000
     }
   },
   "key_packages": [
@@ -70,8 +70,8 @@
     "libstdc++-dev 16.2.0-r5",
     "nodejs-22-upstream 22.24.0-r0",
     "npm 12.0.2-r0",
-    "openssl-4.0-libcrypto 4.0.4-r1",
-    "openssl-4.0-libssl 4.0.4-r1",
+    "openssl-4.0-libcrypto 4.0.4-r2",
+    "openssl-4.0-libssl 4.0.4-r2",
     "pnpm-11.8 11.8.0-r6",
     "yarn 1.22.22-r9"
   ]
