@@ -11,7 +11,7 @@
 # Renovate updates the version from nodejs.org, and the release keys when the Node.js project
 # changes them (scripts/update-node-release-keys.sh refreshes the keyring for that commit).
 # renovate: datasource=git-refs depName=https://github.com/nodejs/release-keys currentValue=main
-# release-keys-commit: 481637f813e912c4aa3622d7964ab426c97b8e8d
+# release-keys-commit: 55afc97b126f104b8d265b4501f0b945230a33f0
 package:
   name: nodejs-22-upstream
   # renovate: datasource=node-version depName=node versioning=node
