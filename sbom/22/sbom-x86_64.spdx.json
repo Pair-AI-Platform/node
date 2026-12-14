@@ -1,6 +1,6 @@
 {
   "SPDXID": "SPDXRef-DOCUMENT",
-  "name": "sbom-sha256:e4ff631977371824bac8c25de6ba8de9675887f6f977cade2c75286823dec33b",
+  "name": "sbom-sha256:5918bb6c5850b9e6a06f1f792cac70b58704636f4deaaeccff2f466f9b17add2",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
     "created": "2026-12-14T03:10:49Z",
@@ -13,13 +13,13 @@
   "dataLicense": "CC0-1.0",
   "documentNamespace": "https://spdx.org/spdxdocs/apko/",
   "documentDescribes": [
-    "SPDXRef-Package-Image-sha256-6ac1af7511bb1b7083ceb45d9ab20d1d7d54491ae132a10e5e04d76ded1854d1"
+    "SPDXRef-Package-Image-sha256-6b08e780a8e34136e618fed767fd4ea0ba6ddd36a18076c99931f7e2f59fec94"
   ],
   "packages": [
     {
-      "SPDXID": "SPDXRef-Package-Image-sha256-6ac1af7511bb1b7083ceb45d9ab20d1d7d54491ae132a10e5e04d76ded1854d1",
-      "name": "sha256:6ac1af7511bb1b7083ceb45d9ab20d1d7d54491ae132a10e5e04d76ded1854d1",
-      "versionInfo": "sha256:6ac1af7511bb1b7083ceb45d9ab20d1d7d54491ae132a10e5e04d76ded1854d1",
+      "SPDXID": "SPDXRef-Package-Image-sha256-6b08e780a8e34136e618fed767fd4ea0ba6ddd36a18076c99931f7e2f59fec94",
+      "name": "sha256:6b08e780a8e34136e618fed767fd4ea0ba6ddd36a18076c99931f7e2f59fec94",
+      "versionInfo": "sha256:6b08e780a8e34136e618fed767fd4ea0ba6ddd36a18076c99931f7e2f59fec94",
       "filesAnalyzed": false,
       "description": "apko container image",
       "downloadLocation": "NOASSERTION",
@@ -28,20 +28,20 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "6ac1af7511bb1b7083ceb45d9ab20d1d7d54491ae132a10e5e04d76ded1854d1"
+          "checksumValue": "6b08e780a8e34136e618fed767fd4ea0ba6ddd36a18076c99931f7e2f59fec94"
         }
       ],
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:oci/node@sha256:6ac1af7511bb1b7083ceb45d9ab20d1d7d54491ae132a10e5e04d76ded1854d1?arch=amd64\u0026mediaType=application%2Fvnd.oci.image.manifest.v1%2Bjson\u0026os=linux",
+          "referenceLocator": "pkg:oci/node@sha256:6b08e780a8e34136e618fed767fd4ea0ba6ddd36a18076c99931f7e2f59fec94?arch=amd64\u0026mediaType=application%2Fvnd.oci.image.manifest.v1%2Bjson\u0026os=linux",
           "referenceType": "purl"
         }
       ]
     },
     {
-      "SPDXID": "SPDXRef-Package-ImageLayer-sha256-e4ff631977371824bac8c25de6ba8de9675887f6f977cade2c75286823dec33b",
-      "name": "sha256:e4ff631977371824bac8c25de6ba8de9675887f6f977cade2c75286823dec33b",
+      "SPDXID": "SPDXRef-Package-ImageLayer-sha256-5918bb6c5850b9e6a06f1f792cac70b58704636f4deaaeccff2f466f9b17add2",
+      "name": "sha256:5918bb6c5850b9e6a06f1f792cac70b58704636f4deaaeccff2f466f9b17add2",
       "versionInfo": "20230201",
       "filesAnalyzed": false,
       "description": "apko operating system layer",
@@ -51,7 +51,7 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:oci/node@sha256:e4ff631977371824bac8c25de6ba8de9675887f6f977cade2c75286823dec33b?arch=amd64\u0026mediaType=application%2Fvnd.oci.image.layer.v1.tar%2Bgzip\u0026os=linux",
+          "referenceLocator": "pkg:oci/node@sha256:5918bb6c5850b9e6a06f1f792cac70b58704636f4deaaeccff2f466f9b17add2?arch=amd64\u0026mediaType=application%2Fvnd.oci.image.layer.v1.tar%2Bgzip\u0026os=linux",
           "referenceType": "purl"
         }
       ]
@@ -1245,9 +1245,9 @@
   ],
   "relationships": [
     {
-      "spdxElementId": "SPDXRef-Package-Image-sha256-6ac1af7511bb1b7083ceb45d9ab20d1d7d54491ae132a10e5e04d76ded1854d1",
+      "spdxElementId": "SPDXRef-Package-Image-sha256-6b08e780a8e34136e618fed767fd4ea0ba6ddd36a18076c99931f7e2f59fec94",
       "relationshipType": "CONTAINS",
-      "relatedSpdxElement": "SPDXRef-Package-ImageLayer-sha256-e4ff631977371824bac8c25de6ba8de9675887f6f977cade2c75286823dec33b"
+      "relatedSpdxElement": "SPDXRef-Package-ImageLayer-sha256-5918bb6c5850b9e6a06f1f792cac70b58704636f4deaaeccff2f466f9b17add2"
     },
     {
       "spdxElementId": "SPDXRef-Package-apk-wolfi-baselayout-20230201-r31",
@@ -1265,7 +1265,7 @@
       "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory-wolfi-baselayout"
     },
     {
-      "spdxElementId": "SPDXRef-Package-Image-sha256-6ac1af7511bb1b7083ceb45d9ab20d1d7d54491ae132a10e5e04d76ded1854d1",
+      "spdxElementId": "SPDXRef-Package-Image-sha256-6b08e780a8e34136e618fed767fd4ea0ba6ddd36a18076c99931f7e2f59fec94",
       "relationshipType": "CONTAINS",
       "relatedSpdxElement": "SPDXRef-Package-apk-wolfi-baselayout-20230201-r31"
     },
@@ -1290,7 +1290,7 @@
       "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory-ca-certificates-bundle"
     },
     {
-      "spdxElementId": "SPDXRef-Package-Image-sha256-6ac1af7511bb1b7083ceb45d9ab20d1d7d54491ae132a10e5e04d76ded1854d1",
+      "spdxElementId": "SPDXRef-Package-Image-sha256-6b08e780a8e34136e618fed767fd4ea0ba6ddd36a18076c99931f7e2f59fec94",
       "relationshipType": "CONTAINS",
       "relatedSpdxElement": "SPDXRef-Package-apk-ca-certificates-bundle-20261118-r0"
     },
@@ -1315,7 +1315,7 @@
       "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory-glibc-2.44-locale-posix"
     },
     {
-      "spdxElementId": "SPDXRef-Package-Image-sha256-6ac1af7511bb1b7083ceb45d9ab20d1d7d54491ae132a10e5e04d76ded1854d1",
+      "spdxElementId": "SPDXRef-Package-Image-sha256-6b08e780a8e34136e618fed767fd4ea0ba6ddd36a18076c99931f7e2f59fec94",
       "relationshipType": "CONTAINS",
       "relatedSpdxElement": "SPDXRef-Package-apk-glibc-2.44-locale-posix-2.44-r35"
     },
@@ -1340,7 +1340,7 @@
       "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory-libgcc"
     },
     {
-      "spdxElementId": "SPDXRef-Package-Image-sha256-6ac1af7511bb1b7083ceb45d9ab20d1d7d54491ae132a10e5e04d76ded1854d1",
+      "spdxElementId": "SPDXRef-Package-Image-sha256-6b08e780a8e34136e618fed767fd4ea0ba6ddd36a18076c99931f7e2f59fec94",
       "relationshipType": "CONTAINS",
       "relatedSpdxElement": "SPDXRef-Package-apk-libgcc-16.2.0-r5"
     },
@@ -1365,7 +1365,7 @@
       "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory-glibc-2.44"
     },
     {
-      "spdxElementId": "SPDXRef-Package-Image-sha256-6ac1af7511bb1b7083ceb45d9ab20d1d7d54491ae132a10e5e04d76ded1854d1",
+      "spdxElementId": "SPDXRef-Package-Image-sha256-6b08e780a8e34136e618fed767fd4ea0ba6ddd36a18076c99931f7e2f59fec94",
       "relationshipType": "CONTAINS",
       "relatedSpdxElement": "SPDXRef-Package-apk-glibc-2.44-2.44-r35"
     },
@@ -1390,7 +1390,7 @@
       "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory-ld-linux-2.44"
     },
     {
-      "spdxElementId": "SPDXRef-Package-Image-sha256-6ac1af7511bb1b7083ceb45d9ab20d1d7d54491ae132a10e5e04d76ded1854d1",
+      "spdxElementId": "SPDXRef-Package-Image-sha256-6b08e780a8e34136e618fed767fd4ea0ba6ddd36a18076c99931f7e2f59fec94",
       "relationshipType": "CONTAINS",
       "relatedSpdxElement": "SPDXRef-Package-apk-ld-linux-2.44-2.44-r35"
     },
@@ -1415,7 +1415,7 @@
       "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory-ncurses-terminfo-base"
     },
     {
-      "spdxElementId": "SPDXRef-Package-Image-sha256-6ac1af7511bb1b7083ceb45d9ab20d1d7d54491ae132a10e5e04d76ded1854d1",
+      "spdxElementId": "SPDXRef-Package-Image-sha256-6b08e780a8e34136e618fed767fd4ea0ba6ddd36a18076c99931f7e2f59fec94",
       "relationshipType": "CONTAINS",
       "relatedSpdxElement": "SPDXRef-Package-apk-ncurses-terminfo-base-6.6.20261212-r0"
     },
@@ -1440,7 +1440,7 @@
       "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory-ncurses"
     },
     {
-      "spdxElementId": "SPDXRef-Package-Image-sha256-6ac1af7511bb1b7083ceb45d9ab20d1d7d54491ae132a10e5e04d76ded1854d1",
+      "spdxElementId": "SPDXRef-Package-Image-sha256-6b08e780a8e34136e618fed767fd4ea0ba6ddd36a18076c99931f7e2f59fec94",
       "relationshipType": "CONTAINS",
       "relatedSpdxElement": "SPDXRef-Package-apk-ncurses-6.6.20261212-r0"
     },
@@ -1465,7 +1465,7 @@
       "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory-bash"
     },
     {
-      "spdxElementId": "SPDXRef-Package-Image-sha256-6ac1af7511bb1b7083ceb45d9ab20d1d7d54491ae132a10e5e04d76ded1854d1",
+      "spdxElementId": "SPDXRef-Package-Image-sha256-6b08e780a8e34136e618fed767fd4ea0ba6ddd36a18076c99931f7e2f59fec94",
       "relationshipType": "CONTAINS",
       "relatedSpdxElement": "SPDXRef-Package-apk-bash-5.3-r15"
     },
@@ -1490,7 +1490,7 @@
       "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory-libxcrypt"
     },
     {
-      "spdxElementId": "SPDXRef-Package-Image-sha256-6ac1af7511bb1b7083ceb45d9ab20d1d7d54491ae132a10e5e04d76ded1854d1",
+      "spdxElementId": "SPDXRef-Package-Image-sha256-6b08e780a8e34136e618fed767fd4ea0ba6ddd36a18076c99931f7e2f59fec94",
       "relationshipType": "CONTAINS",
       "relatedSpdxElement": "SPDXRef-Package-apk-libxcrypt-4.5.2-r8"
     },
@@ -1515,7 +1515,7 @@
       "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory-libcrypt1-2.44"
     },
     {
-      "spdxElementId": "SPDXRef-Package-Image-sha256-6ac1af7511bb1b7083ceb45d9ab20d1d7d54491ae132a10e5e04d76ded1854d1",
+      "spdxElementId": "SPDXRef-Package-Image-sha256-6b08e780a8e34136e618fed767fd4ea0ba6ddd36a18076c99931f7e2f59fec94",
       "relationshipType": "CONTAINS",
       "relatedSpdxElement": "SPDXRef-Package-apk-libcrypt1-2.44-2.44-r35"
     },
@@ -1540,7 +1540,7 @@
       "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory-busybox"
     },
     {
-      "spdxElementId": "SPDXRef-Package-Image-sha256-6ac1af7511bb1b7083ceb45d9ab20d1d7d54491ae132a10e5e04d76ded1854d1",
+      "spdxElementId": "SPDXRef-Package-Image-sha256-6b08e780a8e34136e618fed767fd4ea0ba6ddd36a18076c99931f7e2f59fec94",
       "relationshipType": "CONTAINS",
       "relatedSpdxElement": "SPDXRef-Package-apk-busybox-1.38.0-r4"
     },
@@ -1565,7 +1565,7 @@
       "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory-libstdc--"
     },
     {
-      "spdxElementId": "SPDXRef-Package-Image-sha256-6ac1af7511bb1b7083ceb45d9ab20d1d7d54491ae132a10e5e04d76ded1854d1",
+      "spdxElementId": "SPDXRef-Package-Image-sha256-6b08e780a8e34136e618fed767fd4ea0ba6ddd36a18076c99931f7e2f59fec94",
       "relationshipType": "CONTAINS",
       "relatedSpdxElement": "SPDXRef-Package-apk-libstdcC43C43-16.2.0-r5"
     },
@@ -1575,7 +1575,7 @@
       "relatedSpdxElement": "SPDXRef-Package-Melange-melange-nodejs-22-upstream.yaml-b0df505469efef2c4be4fbbb376b955059d2cef8"
     },
     {
-      "spdxElementId": "SPDXRef-Package-Image-sha256-6ac1af7511bb1b7083ceb45d9ab20d1d7d54491ae132a10e5e04d76ded1854d1",
+      "spdxElementId": "SPDXRef-Package-Image-sha256-6b08e780a8e34136e618fed767fd4ea0ba6ddd36a18076c99931f7e2f59fec94",
       "relationshipType": "CONTAINS",
       "relatedSpdxElement": "SPDXRef-Package-apk-nodejs-22-upstream-22.24.0-r0"
     },
@@ -1600,7 +1600,7 @@
       "relatedSpdxElement": "SPDXRef-DocumentRoot-Directory-tzdata"
     },
     {
-      "spdxElementId": "SPDXRef-Package-Image-sha256-6ac1af7511bb1b7083ceb45d9ab20d1d7d54491ae132a10e5e04d76ded1854d1",
+      "spdxElementId": "SPDXRef-Package-Image-sha256-6b08e780a8e34136e618fed767fd4ea0ba6ddd36a18076c99931f7e2f59fec94",
       "relationshipType": "CONTAINS",
       "relatedSpdxElement": "SPDXRef-Package-apk-tzdata-2026f-r1"
     }
