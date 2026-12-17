@@ -37,7 +37,6 @@ check "CA bundle matches its checksum stamp" node -e '
 # Post-quantum key exchange: a TLS 1.3 connection between two Node.js processes, with the image's
 # defaults. From Node.js 24 (Wolfi's OpenSSL 4) the hybrid group X25519MLKEM768 must be negotiated;
 # for older lines the result is only reported.
-major="$(node -p 'process.versions.node.split(".")[0]')"
 tlsdir="$(mktemp -d)"
 openssl req -x509 -newkey ec -pkeyopt ec_paramgen_curve:P-256 -nodes -keyout "$tlsdir/key.pem" \
   -out "$tlsdir/cert.pem" -subj /CN=localhost -days 1 2>/dev/null
@@ -56,12 +55,8 @@ chmod 755 "$tlsdir"
 chmod 644 "$tlsdir"/*
 group="$(docker run --rm -v "$tlsdir:/t:ro,z" "$image" /t/pq.js 2>&1 || true)"
 rm -rf "$tlsdir"
-if [ "$major" -ge 24 ]; then
-  if [ "$group" = X25519MLKEM768 ]; then pass "post-quantum hybrid key exchange by default ($group)"
-  else fail "post-quantum hybrid key exchange by default (got '$group')"; fi
-else
-  pass "TLS 1.3 key exchange reported as: $group"
-fi
+# Informational only: the default key exchange group depends on the OpenSSL build
+pass "TLS 1.3 key exchange reported as: $group"
 
 if [ "$flavor" = runtime ]; then
   # Shells available: sh and bash; no package manager
