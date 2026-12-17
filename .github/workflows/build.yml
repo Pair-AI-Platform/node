@@ -75,7 +75,7 @@ jobs:
         uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
         with:
           # renovate: datasource=github-releases depName=sigstore/cosign
-          cosign-release: v3.1.6
+          cosign-release: v3.1.7
 
       - name: Install melange
         run: |
@@ -152,7 +152,7 @@ jobs:
         uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
         with:
           # renovate: datasource=github-releases depName=sigstore/cosign
-          cosign-release: v3.1.6
+          cosign-release: v3.1.7
 
       # apko from its GitHub release, verified (scripts/install-tools.sh)
       - name: Install apko
@@ -274,7 +274,7 @@ jobs:
           persist-credentials: false
 
       - name: Install oras
-        uses: oras-project/setup-oras@ac735097e22fe643015b0d19645f7c9a69942128 # v2.0.4
+        uses: oras-project/setup-oras@7aaaa39a92a58d993bf61fb110ec1fe52ce4b965 # v2.0.5
         with:
           # renovate: datasource=github-releases depName=oras-project/oras
           version: 1.3.6
@@ -283,7 +283,7 @@ jobs:
         uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
         with:
           # renovate: datasource=github-releases depName=sigstore/cosign
-          cosign-release: v3.1.6
+          cosign-release: v3.1.7
 
       - name: Install apko
         run: |
