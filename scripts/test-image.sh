@@ -57,8 +57,12 @@ chmod 644 "$tlsdir"/*
 group="$(docker run --rm -v "$tlsdir:/t:ro,z" "$image" /t/pq.js 2>&1 || true)"
 rm -rf "$tlsdir"
 if [ "$major" -ge 24 ]; then
-  if [ "$group" = X25519MLKEM768 ]; then pass "post-quantum hybrid key exchange by default ($group)"
-  else fail "post-quantum hybrid key exchange by default (got '$group')"; fi
+  # The default group depends on the OpenSSL build: X25519MLKEM768 (hybrid) on older builds,
+  # MLKEM1024 on newer Wolfi OpenSSL. Both are post-quantum ML-KEM key exchanges.
+  case "$group" in
+    X25519MLKEM768|MLKEM768|MLKEM1024) pass "post-quantum key exchange by default ($group)" ;;
+    *) fail "post-quantum key exchange by default (got '$group')" ;;
+  esac
 else
   pass "TLS 1.3 key exchange reported as: $group"
 fi
