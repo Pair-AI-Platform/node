@@ -1,8 +1,8 @@
 {
   "family": "26-dev",
-  "release": "26.15.0-dev-20261217.747",
-  "node": "26.15.0",
-  "digest": "sha256:93b0461db03783bbaf5f9ce707e71136eec9a47c377990585d30c5ba1e399d5b",
+  "release": "26.15.1-dev-20261217.750",
+  "node": "26.15.1",
+  "digest": "sha256:74a670eb648593c9f3e11a62856c936c17fa27f8248cc4b3bb86dc01d2c9142f",
   "stig": {
     "x86_64": {
       "counts": {
@@ -44,21 +44,21 @@
   "sbom": {
     "x86_64": {
       "packages": 86,
-      "spdx_packages": 534
+      "spdx_packages": 532
     },
     "aarch64": {
       "packages": 86,
-      "spdx_packages": 534
+      "spdx_packages": 532
     }
   },
   "size": {
     "x86_64": {
-      "compressed": 292167908,
-      "installed": 785786206
+      "compressed": 288688034,
+      "installed": 784607626
     },
     "aarch64": {
-      "compressed": 276018964,
-      "installed": 840642594
+      "compressed": 273114055,
+      "installed": 844131575
     }
   },
   "key_packages": [
@@ -70,7 +70,7 @@
     "libstdc++ 16.2.0-r5",
     "libstdc++-dev 16.2.0-r5",
     "libuv 1.53.0-r1",
-    "nodejs-26 26.15.0-r0",
+    "nodejs-26 26.15.1-r0",
     "npm 12.0.2-r0",
     "openssl-4.0-libcrypto 4.0.4-r6",
     "openssl-4.0-libssl 4.0.4-r6",
