@@ -5,74 +5,123 @@ table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.5rem 0}
 th,td{border:1px solid #d0d7de;padding:.35rem .6rem;text-align:left;vertical-align:top}
 th{background:#f6f8fa}code{font-size:.85rem}.Critical,.High{color:#cf222e;font-weight:600}
 .Medium{color:#9a6700;font-weight:600}.muted{color:#656d76}
-</style></head><body><h1>ghcr.io/pair-ai-platform/node:24.22.3-20261208.605</h1>
-<p>Node.js 24.22.3 (runtime). Tags: <code>24.22.3-20261208.605</code>, <code>24</code>, <code>24.22</code>, <code>24.22.3</code>. Index digest <code>sha256:83d0f6549d198c229e67fd28b5117c68de0186cd68a0cf28be9182d8697e49f4</code>.</p>
+</style></head><body><h1>ghcr.io/pair-ai-platform/node:24.22.3-20261217.747</h1>
+<p>Node.js 24.22.3 (runtime). Tags: <code>24.22.3-20261217.747</code>, <code>24</code>, <code>24.22</code>, <code>24.22.3</code>. Index digest <code>sha256:b60fc41367c457f46d6021fad3baddb3921d6f9ea7569f03d1b4bacefb0ee68d</code>.</p>
 <p><a href="#vulnerabilities">Vulnerabilities</a> · <a href="#sbom">SBOM</a> · <a href="#stig">Hardening profile</a></p>
 <h2 id="vulnerabilities">Vulnerabilities</h2>
-<p>None found.
+<p>High: 7 · Medium: 11 · Low: 2 · Unknown: 16
  <span class="muted">(Grype)</span></p>
+<table><tr><th>ID</th><th>Severity</th><th>Package</th><th>Installed</th><th>Comes from</th><th>Fixed upstream in</th><th>Architectures</th></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-136270">CVE-2026-136270</a></td><td class="High">High</td><td><code>glibc-2.44</code></td><td>2.44-r37</td><td><code>glibc-2.44 2.44-r37</code></td><td>no fix yet</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143941">CVE-2026-143941</a></td><td class="High">High</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143942">CVE-2026-143942</a></td><td class="High">High</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143943">CVE-2026-143943</a></td><td class="High">High</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143948">CVE-2026-143948</a></td><td class="High">High</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146837">CVE-2026-146837</a></td><td class="High">High</td><td><code>glibc-2.44</code></td><td>2.44-r37</td><td><code>glibc-2.44 2.44-r37</code></td><td>no fix yet</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-146838">CVE-2026-146838</a></td><td class="High">High</td><td><code>glibc-2.44</code></td><td>2.44-r37</td><td><code>glibc-2.44 2.44-r37</code></td><td>no fix yet</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143884">CVE-2026-143884</a></td><td class="Medium">Medium</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143936">CVE-2026-143936</a></td><td class="Medium">Medium</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143937">CVE-2026-143937</a></td><td class="Medium">Medium</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143938">CVE-2026-143938</a></td><td class="Medium">Medium</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143940">CVE-2026-143940</a></td><td class="Medium">Medium</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143947">CVE-2026-143947</a></td><td class="Medium">Medium</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-143949">CVE-2026-143949</a></td><td class="Medium">Medium</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144275">CVE-2026-144275</a></td><td class="Medium">Medium</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144276">CVE-2026-144276</a></td><td class="Medium">Medium</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144277">CVE-2026-144277</a></td><td class="Medium">Medium</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-144283">CVE-2026-144283</a></td><td class="Medium">Medium</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-123873">CVE-2026-123873</a></td><td class="Low">Low</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-145112">CVE-2026-145112</a></td><td class="Low">Low</td><td><code>glibc-2.44</code></td><td>2.44-r37</td><td><code>glibc-2.44 2.44-r37</code></td><td>no fix yet</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://github.com/advisories/GHSA-24gr-q5gw-wc82">GHSA-24gr-q5gw-wc82</a></td><td class="Unknown">Unknown</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://github.com/advisories/GHSA-2vp3-pp86-9qww">GHSA-2vp3-pp86-9qww</a></td><td class="Unknown">Unknown</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://github.com/advisories/GHSA-3479-wg9c-498m">GHSA-3479-wg9c-498m</a></td><td class="Unknown">Unknown</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://github.com/advisories/GHSA-58ww-26mh-px25">GHSA-58ww-26mh-px25</a></td><td class="Unknown">Unknown</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://github.com/advisories/GHSA-6jgv-42mc-h5qq">GHSA-6jgv-42mc-h5qq</a></td><td class="Unknown">Unknown</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://github.com/advisories/GHSA-89p5-9vjw-6269">GHSA-89p5-9vjw-6269</a></td><td class="Unknown">Unknown</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://github.com/advisories/GHSA-c2mc-f69h-26h2">GHSA-c2mc-f69h-26h2</a></td><td class="Unknown">Unknown</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://github.com/advisories/GHSA-jj97-2fhq-h3wv">GHSA-jj97-2fhq-h3wv</a></td><td class="Unknown">Unknown</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://github.com/advisories/GHSA-mvm9-crjf-84fh">GHSA-mvm9-crjf-84fh</a></td><td class="Unknown">Unknown</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://github.com/advisories/GHSA-prx2-6hv7-385f">GHSA-prx2-6hv7-385f</a></td><td class="Unknown">Unknown</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://github.com/advisories/GHSA-qxfg-8x37-gh54">GHSA-qxfg-8x37-gh54</a></td><td class="Unknown">Unknown</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://github.com/advisories/GHSA-r4mx-ww4m-rpjq">GHSA-r4mx-ww4m-rpjq</a></td><td class="Unknown">Unknown</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://github.com/advisories/GHSA-r88r-hhvc-ff4q">GHSA-r88r-hhvc-ff4q</a></td><td class="Unknown">Unknown</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://github.com/advisories/GHSA-rgf9-prhm-37v7">GHSA-rgf9-prhm-37v7</a></td><td class="Unknown">Unknown</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://github.com/advisories/GHSA-vh47-9q8p-682x">GHSA-vh47-9q8p-682x</a></td><td class="Unknown">Unknown</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+<tr><td><a href="https://github.com/advisories/GHSA-xx32-5xrf-97hj">GHSA-xx32-5xrf-97hj</a></td><td class="Unknown">Unknown</td><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td><code>nodejs-24 24.22.3-r2</code></td><td>24.24.0-r0</td><td>x86_64, aarch64</td></tr>
+</table>
+<p class="muted">Comes from is the Wolfi package that brings the affected code into the image; a library bundled inside npm, for example, comes from the npm package. Fixed upstream in is the version of the affected code that fixes it; the image gets the fix when the package it comes from ships that version, and the next build after that publishes it.</p>
 <h2 id="sbom">SBOM</h2><p>One SPDX SBOM per architecture, also attached to the image as a signed attestation.</p>
-<h3 id="sbom-x86_64">x86_64: 27 packages</h3>
+<h3 id="sbom-x86_64">x86_64: 32 packages</h3>
 <p><a href="../sbom/24/sbom-x86_64.spdx.json">Download sbom-x86_64.spdx.json</a> · 55.9 MB compressed, 147.4 MB installed</p>
 <table><tr><th>Package</th><th>Version</th><th>License</th></tr>
+<tr><td><code>PQC-MLDSA</code></td><td>1-r0</td><td>NIST-PD</td></tr>
+<tr><td><code>PQC-MLKEM</code></td><td>1-r0</td><td>NIST-PD</td></tr>
+<tr><td><code>PQC-RFC-10024</code></td><td>1-r0</td><td>LicenseRef-scancode-ietf</td></tr>
+<tr><td><code>PQC-SLHDSA</code></td><td>1-r0</td><td>NIST-PD</td></tr>
 <tr><td><code>bash</code></td><td>5.3-r15</td><td>GPL-3.0-or-later</td></tr>
 <tr><td><code>busybox</code></td><td>1.38.0-r4</td><td>GPL-2.0-only</td></tr>
 <tr><td><code>c-ares</code></td><td>1.34.9-r1</td><td>MIT</td></tr>
 <tr><td><code>ca-certificates-bundle</code></td><td>20261118-r0</td><td>MPL-2.0 AND MIT</td></tr>
-<tr><td><code>glibc-2.44</code></td><td>2.44-r32</td><td>LGPL-2.1-or-later</td></tr>
-<tr><td><code>glibc-2.44-locale-posix</code></td><td>2.44-r32</td><td>LGPL-2.1-or-later</td></tr>
+<tr><td><code>glibc-2.44</code></td><td>2.44-r37</td><td>LGPL-2.1-or-later</td></tr>
+<tr><td><code>glibc-2.44-locale-posix</code></td><td>2.44-r37</td><td>LGPL-2.1-or-later</td></tr>
 <tr><td><code>icu79-data-full</code></td><td>79.1-r3</td><td>MIT</td></tr>
-<tr><td><code>ld-linux-2.44</code></td><td>2.44-r32</td><td>LGPL-2.1-or-later</td></tr>
+<tr><td><code>ld-linux-2.44</code></td><td>2.44-r37</td><td>LGPL-2.1-or-later</td></tr>
 <tr><td><code>libbrotlicommon1</code></td><td>1.2.1-r4</td><td>MIT</td></tr>
 <tr><td><code>libbrotlidec1</code></td><td>1.2.1-r4</td><td>MIT</td></tr>
 <tr><td><code>libbrotlienc1</code></td><td>1.2.1-r4</td><td>MIT</td></tr>
-<tr><td><code>libcrypt1-2.44</code></td><td>2.44-r32</td><td>LGPL-2.1-or-later</td></tr>
+<tr><td><code>libcrypt1-2.44</code></td><td>2.44-r37</td><td>LGPL-2.1-or-later</td></tr>
 <tr><td><code>libgcc</code></td><td>16.2.0-r5</td><td>GPL-3.0-or-later WITH GCC-exception-3.1</td></tr>
 <tr><td><code>libicu79</code></td><td>79.1-r3</td><td>MIT</td></tr>
 <tr><td><code>libnghttp2-14</code></td><td>1.71.0-r2</td><td>MIT</td></tr>
 <tr><td><code>libstdc++</code></td><td>16.2.0-r5</td><td>GPL-3.0-or-later WITH GCC-exception-3.1</td></tr>
 <tr><td><code>libuv</code></td><td>1.53.0-r1</td><td>MIT AND ISC</td></tr>
 <tr><td><code>libxcrypt</code></td><td>4.5.2-r8</td><td>GPL-2.0-or-later AND LGPL-2.1-or-later</td></tr>
-<tr><td><code>ncurses</code></td><td>6.6.20261205-r0</td><td>MIT</td></tr>
-<tr><td><code>ncurses-terminfo-base</code></td><td>6.6.20261205-r0</td><td>MIT</td></tr>
+<tr><td><code>ncurses</code></td><td>6.6.20261212-r0</td><td>MIT</td></tr>
+<tr><td><code>ncurses-terminfo-base</code></td><td>6.6.20261212-r0</td><td>MIT</td></tr>
 <tr><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td>MIT</td></tr>
-<tr><td><code>openssl-4.0-libcrypto</code></td><td>4.0.4-r0</td><td>Apache-2.0</td></tr>
-<tr><td><code>openssl-4.0-libssl</code></td><td>4.0.4-r0</td><td>Apache-2.0</td></tr>
-<tr><td><code>openssl-provider-legacy-allowed</code></td><td>4.1.1-r0</td><td>Apache-2.0</td></tr>
+<tr><td><code>openssl-4.0-libcrypto</code></td><td>4.0.4-r6</td><td>Apache-2.0</td></tr>
+<tr><td><code>openssl-4.0-libssl</code></td><td>4.0.4-r6</td><td>Apache-2.0</td></tr>
+<tr><td><code>openssl-provider-legacy-allowed</code></td><td>4.1.1-r1</td><td>Apache-2.0</td></tr>
 <tr><td><code>tzdata</code></td><td>2026f-r1</td><td>CC-PDDC</td></tr>
 <tr><td><code>wolfi-baselayout</code></td><td>20230201-r31</td><td>MIT</td></tr>
-<tr><td><code>zlib</code></td><td>1.4-r0</td><td>MPL-2.0 AND MIT</td></tr>
+<tr><td><code>wolfi-openssl-cbom</code></td><td>1-r0</td><td>Apache-2.0</td></tr>
+<tr><td><code>zlib</code></td><td>1.4-r1</td><td>MPL-2.0 AND MIT</td></tr>
 </table>
-<h3 id="sbom-aarch64">aarch64: 27 packages</h3>
-<p><a href="../sbom/24/sbom-aarch64.spdx.json">Download sbom-aarch64.spdx.json</a> · 53.3 MB compressed, 142.5 MB installed</p>
+<h3 id="sbom-aarch64">aarch64: 32 packages</h3>
+<p><a href="../sbom/24/sbom-aarch64.spdx.json">Download sbom-aarch64.spdx.json</a> · 53.2 MB compressed, 142.5 MB installed</p>
 <table><tr><th>Package</th><th>Version</th><th>License</th></tr>
+<tr><td><code>PQC-MLDSA</code></td><td>1-r0</td><td>NIST-PD</td></tr>
+<tr><td><code>PQC-MLKEM</code></td><td>1-r0</td><td>NIST-PD</td></tr>
+<tr><td><code>PQC-RFC-10024</code></td><td>1-r0</td><td>LicenseRef-scancode-ietf</td></tr>
+<tr><td><code>PQC-SLHDSA</code></td><td>1-r0</td><td>NIST-PD</td></tr>
 <tr><td><code>bash</code></td><td>5.3-r15</td><td>GPL-3.0-or-later</td></tr>
 <tr><td><code>busybox</code></td><td>1.38.0-r4</td><td>GPL-2.0-only</td></tr>
 <tr><td><code>c-ares</code></td><td>1.34.9-r1</td><td>MIT</td></tr>
 <tr><td><code>ca-certificates-bundle</code></td><td>20261118-r0</td><td>MPL-2.0 AND MIT</td></tr>
-<tr><td><code>glibc-2.44</code></td><td>2.44-r32</td><td>LGPL-2.1-or-later</td></tr>
-<tr><td><code>glibc-2.44-locale-posix</code></td><td>2.44-r32</td><td>LGPL-2.1-or-later</td></tr>
+<tr><td><code>glibc-2.44</code></td><td>2.44-r37</td><td>LGPL-2.1-or-later</td></tr>
+<tr><td><code>glibc-2.44-locale-posix</code></td><td>2.44-r37</td><td>LGPL-2.1-or-later</td></tr>
 <tr><td><code>icu79-data-full</code></td><td>79.1-r3</td><td>MIT</td></tr>
-<tr><td><code>ld-linux-2.44</code></td><td>2.44-r32</td><td>LGPL-2.1-or-later</td></tr>
+<tr><td><code>ld-linux-2.44</code></td><td>2.44-r37</td><td>LGPL-2.1-or-later</td></tr>
 <tr><td><code>libbrotlicommon1</code></td><td>1.2.1-r4</td><td>MIT</td></tr>
 <tr><td><code>libbrotlidec1</code></td><td>1.2.1-r4</td><td>MIT</td></tr>
 <tr><td><code>libbrotlienc1</code></td><td>1.2.1-r4</td><td>MIT</td></tr>
-<tr><td><code>libcrypt1-2.44</code></td><td>2.44-r32</td><td>LGPL-2.1-or-later</td></tr>
+<tr><td><code>libcrypt1-2.44</code></td><td>2.44-r37</td><td>LGPL-2.1-or-later</td></tr>
 <tr><td><code>libgcc</code></td><td>16.2.0-r5</td><td>GPL-3.0-or-later WITH GCC-exception-3.1</td></tr>
 <tr><td><code>libicu79</code></td><td>79.1-r3</td><td>MIT</td></tr>
 <tr><td><code>libnghttp2-14</code></td><td>1.71.0-r2</td><td>MIT</td></tr>
 <tr><td><code>libstdc++</code></td><td>16.2.0-r5</td><td>GPL-3.0-or-later WITH GCC-exception-3.1</td></tr>
 <tr><td><code>libuv</code></td><td>1.53.0-r1</td><td>MIT AND ISC</td></tr>
 <tr><td><code>libxcrypt</code></td><td>4.5.2-r8</td><td>GPL-2.0-or-later AND LGPL-2.1-or-later</td></tr>
-<tr><td><code>ncurses</code></td><td>6.6.20261205-r0</td><td>MIT</td></tr>
-<tr><td><code>ncurses-terminfo-base</code></td><td>6.6.20261205-r0</td><td>MIT</td></tr>
+<tr><td><code>ncurses</code></td><td>6.6.20261212-r0</td><td>MIT</td></tr>
+<tr><td><code>ncurses-terminfo-base</code></td><td>6.6.20261212-r0</td><td>MIT</td></tr>
 <tr><td><code>nodejs-24</code></td><td>24.22.3-r2</td><td>MIT</td></tr>
-<tr><td><code>openssl-4.0-libcrypto</code></td><td>4.0.4-r0</td><td>Apache-2.0</td></tr>
-<tr><td><code>openssl-4.0-libssl</code></td><td>4.0.4-r0</td><td>Apache-2.0</td></tr>
-<tr><td><code>openssl-provider-legacy-allowed</code></td><td>4.1.1-r0</td><td>Apache-2.0</td></tr>
+<tr><td><code>openssl-4.0-libcrypto</code></td><td>4.0.4-r6</td><td>Apache-2.0</td></tr>
+<tr><td><code>openssl-4.0-libssl</code></td><td>4.0.4-r6</td><td>Apache-2.0</td></tr>
+<tr><td><code>openssl-provider-legacy-allowed</code></td><td>4.1.1-r1</td><td>Apache-2.0</td></tr>
 <tr><td><code>tzdata</code></td><td>2026f-r1</td><td>CC-PDDC</td></tr>
 <tr><td><code>wolfi-baselayout</code></td><td>20230201-r31</td><td>MIT</td></tr>
-<tr><td><code>zlib</code></td><td>1.4-r0</td><td>MPL-2.0 AND MIT</td></tr>
+<tr><td><code>wolfi-openssl-cbom</code></td><td>1-r0</td><td>Apache-2.0</td></tr>
+<tr><td><code>zlib</code></td><td>1.4-r1</td><td>MPL-2.0 AND MIT</td></tr>
 </table>
 <h2 id="stig">Hardening profile (OpenSCAP, DISA GPOS SRG)</h2><p class="muted">Derived from the DISA General Purpose Operating System SRG; not an official DISA STIG for containers.</p><table><tr><th>Architecture</th><th>Passed / applicable</th><th>Not applicable</th><th>Report</th></tr>
 <tr><td>x86_64</td><td>85 / 91 (93.4%)</td><td>107</td><td><a href="../reports/24/stig-x86_64.html">OpenSCAP report</a></td></tr>

@@ -1,8 +1,8 @@
 {
   "family": "26-dev",
-  "release": "26.14.0-dev-20261209.617",
-  "node": "26.14.0",
-  "digest": "sha256:5452ab9a6b4d20ff5c745a2696619afcb4c04e6c4c9aa842f443ab8e4feba185",
+  "release": "26.15.0-dev-20261217.747",
+  "node": "26.15.0",
+  "digest": "sha256:93b0461db03783bbaf5f9ce707e71136eec9a47c377990585d30c5ba1e399d5b",
   "stig": {
     "x86_64": {
       "counts": {
@@ -26,54 +26,54 @@
   "vulnerabilities": {
     "x86_64": {
       "Critical": 0,
-      "High": 29,
-      "Medium": 26,
-      "Low": 3,
+      "High": 32,
+      "Medium": 27,
+      "Low": 4,
       "Negligible": 1,
       "Unknown": 0
     },
     "aarch64": {
       "Critical": 0,
-      "High": 29,
-      "Medium": 26,
-      "Low": 3,
+      "High": 32,
+      "Medium": 27,
+      "Low": 4,
       "Negligible": 1,
       "Unknown": 0
     }
   },
   "sbom": {
     "x86_64": {
-      "packages": 81,
-      "spdx_packages": 532
+      "packages": 86,
+      "spdx_packages": 534
     },
     "aarch64": {
-      "packages": 81,
-      "spdx_packages": 532
+      "packages": 86,
+      "spdx_packages": 534
     }
   },
   "size": {
     "x86_64": {
-      "compressed": 292116132,
-      "installed": 785733471
+      "compressed": 292167908,
+      "installed": 785786206
     },
     "aarch64": {
-      "compressed": 275906205,
-      "installed": 840621613
+      "compressed": 276018964,
+      "installed": 840642594
     }
   },
   "key_packages": [
     "ca-certificates-bundle 20261118-r0",
-    "glibc-2.44 2.44-r32",
-    "glibc-2.44-dev 2.44-r32",
-    "glibc-2.44-iconv-common 2.44-r32",
+    "glibc-2.44 2.44-r37",
+    "glibc-2.44-dev 2.44-r37",
+    "glibc-2.44-iconv-common 2.44-r37",
     "libicu79 79.1-r3",
     "libstdc++ 16.2.0-r5",
     "libstdc++-dev 16.2.0-r5",
     "libuv 1.53.0-r1",
-    "nodejs-26 26.14.0-r0",
+    "nodejs-26 26.15.0-r0",
     "npm 12.0.2-r0",
-    "openssl-4.0-libcrypto 4.0.4-r0",
-    "openssl-4.0-libssl 4.0.4-r0",
+    "openssl-4.0-libcrypto 4.0.4-r6",
+    "openssl-4.0-libssl 4.0.4-r6",
     "pnpm-11.8 11.8.0-r6",
     "yarn 1.22.22-r9"
   ]
