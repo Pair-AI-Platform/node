@@ -61,11 +61,13 @@ jobs:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
           BRANCH: wolfi-watch/packages
         run: |
-          if git diff --quiet -- wolfi-state.txt; then
+          # status, not diff: the very first state is a new (untracked) file
+          if [ -z "$(git status --porcelain -- wolfi-state.txt)" ]; then
             echo "No Wolfi package changed"
             exit 0
           fi
           # "name old -> new" per package (x86_64; aarch64 moves with it)
+          git add -N wolfi-state.txt
           changes="$(git diff -U0 -- wolfi-state.txt | awk '
             /^[-+][^-+]/ && $2 == "x86_64" { s = substr($1, 1, 1); n = $3
               if (s == "-") old[n] = $4; else new[n] = $4 }
