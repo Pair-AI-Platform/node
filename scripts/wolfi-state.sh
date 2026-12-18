@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Prints the Wolfi packages every image would get if it were built now: one "<image> <arch> <name>
 # <version>" line each, sorted. The hourly watcher (wolfi-watch.yml) compares its hash with the last
-# run and starts a release as soon as Wolfi has published a new version of anything in the images.
+# state in wolfi-state.txt and opens a pull request as soon as Wolfi has published a new version of
+# anything in the images.
 #
 #   scripts/wolfi-state.sh
 #

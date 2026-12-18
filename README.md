@@ -223,8 +223,8 @@ oras discover --format tree "$IMAGE"
 
 ## Cryptography
 
-The Node.js 24 and 26 images use the OpenSSL that Wolfi ships (4.0), with its default settings;
-Node.js 22 uses the OpenSSL built into the official binary (3.5.x) ([details](docs/NODE-SOURCES.md)).
+The Node.js 26 image uses the OpenSSL that Wolfi ships (4.0), with its default settings;
+Node.js 22 and 24 use the OpenSSL built into the official binary (3.5.x) ([details](docs/NODE-SOURCES.md)).
 
 **Post-quantum key exchange.** With their default settings, Node.js 24 and 26 negotiate the hybrid
 group `X25519MLKEM768` (ML-KEM-768, FIPS 203, combined with X25519) in TLS 1.3, and their `crypto`
@@ -335,7 +335,7 @@ closest references are in two documents:
 
 | What | How |
 | :--- | :--- |
-| Packages inside the images (Node.js 24 and 26, OpenSSL, glibc, npm, …) | Not pinned. Every hour, `wolfi-watch.yml` resolves which Wolfi versions each image would get; as soon as anything changed, it starts the release, which publishes each image whose content changed. A Wolfi fix reaches the images within about an hour; the build every two hours stays as a safety net |
+| Packages inside the images (Node.js 26, OpenSSL, glibc, npm, pnpm, yarn, …) | Not pinned, npm and pnpm included: they resolve to the newest Wolfi package, next majors included. Every hour, `wolfi-watch.yml` resolves which Wolfi versions each image would get; as soon as anything changed, it starts the release, which publishes each image whose content changed. A Wolfi fix reaches the images within about an hour; the build every two hours stays as a safety net |
 | apko, OpenSCAP and Grype images, oras, cosign, GitHub Actions | Pinned by digest or version. [Renovate](renovate.json) opens a pull request, which is automerged once the builds, tests and scans pass |
 | Node.js 22 (official nodejs.org binaries) | Renovate tracks the nodejs.org releases and the Node.js release keys; the pull request is automerged once the images pass ([details](docs/NODE-SOURCES.md)) |
 | A new Node.js line | Add `apko/nodejs-<major>.apko.yaml` and `-dev.apko.yaml` |
@@ -362,6 +362,7 @@ scripts/vuln-scan.sh node:22-amd64 out/vuln
 ```
 apko/nodejs-<major>[-dev].apko.yaml   image definitions
 melange/nodejs-22-upstream.yaml       Node.js 22 from nodejs.org, signature and checksum verified
+melange/nodejs-24-upstream.yaml       Node.js 24 from nodejs.org, signature and checksum verified
 keys/node-packages.rsa.pub            public key of the packages built here
 docs/NODE-SOURCES.md                  where each Node.js line comes from, and why
 scanner/stig-scanner.apko.yaml        the OpenSCAP scanner (Wolfi: openscap, chainguard-security-guide)

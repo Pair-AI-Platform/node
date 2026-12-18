@@ -16,6 +16,8 @@ on:
       # Node.js 22 from nodejs.org: Renovate's version and release-key updates land here
       - 'melange/**'
       - 'keys/**'
+      # Wolfi package updates, merged from wolfi-watch.yml's pull request
+      - 'wolfi-state.txt'
       - 'scripts/**'
       - '.github/workflows/build.yml'
       - '.github/workflows/release.yml'
@@ -142,6 +144,16 @@ jobs:
           for dir in records/status-*; do
             [ -f "$dir/record.json" ] && python3 scripts/release.py pages "$dir" site --no-archive
           done
+          # The landing page lists every family: take the status of the ones not in this run from
+          # gh-pages (keep_files leaves them there), never overwriting what this run wrote
+          if [ -n "$(ls -A site)" ]; then
+            mkdir -p site/status published
+            if git fetch --depth=1 origin gh-pages 2>/dev/null; then
+              git archive FETCH_HEAD status 2>/dev/null | tar -x -C published 2>/dev/null || true
+              cp -n published/status/*.json site/status/ 2>/dev/null || true
+            fi
+            python3 scripts/release.py index site
+          fi
           if [ -n "$(ls -A site)" ]; then echo "any=true" >> "$GITHUB_OUTPUT"; fi
 
       - name: Publish Status Pages

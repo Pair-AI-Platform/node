@@ -1,6 +1,7 @@
 # Node.js 24 development (active LTS): the runtime plus a shell, npm, yarn, pnpm, git and the
 # C/C++ toolchain with Python for native modules (node-gyp). For building applications; ship them
-# on the runtime image. Runs as node (1000:1000).
+# on the runtime image. Runs as node (1000:1000). Node.js 24 itself is nodejs-24-upstream, the
+# official nodejs.org binaries built by melange/nodejs-24-upstream.yaml (see docs/NODE-SOURCES.md).
 contents:
   keyring:
     - https://packages.wolfi.dev/os/wolfi-signing.rsa.pub
@@ -10,12 +11,12 @@ contents:
     - wolfi-baselayout
     - ca-certificates-bundle
     - tzdata
-    # renovate: datasource=apk
-    - nodejs-24=24.22.3-r2
-    # renovate: datasource=apk
-    - npm=12.0.2-r0
+    - nodejs-24-upstream
+    # npm and pnpm unpinned: Wolfi ships each major as its own package (npm-12, pnpm-12, ...), and
+    # these names resolve to the newest one, next majors included
+    - npm
     - yarn
-    - pnpm
+    - cmd:pnpm
     - busybox
     - bash
     - git
@@ -52,7 +53,7 @@ environment:
 
 annotations:
   org.opencontainers.image.title: Node.js 24 (development)
-  org.opencontainers.image.description: Node.js 24 on Wolfi with npm, yarn, pnpm, git and the build toolchain. Non-root.
+  org.opencontainers.image.description: Node.js 24 (nodejs.org) on Wolfi with npm, yarn, pnpm, git and the build toolchain. Non-root.
 
 archs:
   - x86_64

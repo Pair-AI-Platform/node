@@ -273,6 +273,65 @@ def pages(record_dir, site, archive_release=True):
     write_status(rec, site)
 
 
+def write_index(site):
+    """The landing page of GitHub Pages: one row per image family, from the status files in site/status."""
+    site = pathlib.Path(site)
+    families = []
+    for sf in sorted((site / "status").glob("*.json")):
+        try:
+            families.append(json.loads(sf.read_text()))
+        except (OSError, ValueError):
+            continue
+    if not families:
+        return
+    e = html.escape
+    rows = []
+    for f in families:
+        fam = e(f["family"])
+        stig = f.get("stig", {}).get("x86_64", {})
+        vulns = {s: max(f.get("vulnerabilities", {}).get(a, {}).get(s, 0) for a in ARCHES) for s in SEVERITIES}
+        vuln_str = " ".join(f"{s[0]}:{vulns[s]}" for s in SEVERITIES)
+        size = f.get("size", {}).get("x86_64", {}).get("compressed")
+        rows.append(
+            "<tr>"
+            f'<td><a href="images/{fam}.html"><strong>node:{fam}</strong></a></td>'
+            f"<td>{e(str(f.get('node', '')))}</td>"
+            f"<td><code>{e(f.get('release', fam))}</code></td>"
+            f'<td><a href="images/{fam}.html#stig">{stig.get("score", 0)}%</a></td>'
+            f'<td><a href="images/{fam}.html#vulnerabilities">{vuln_str}</a></td>'
+            f"<td>{mb(size) if size else ''}</td>"
+            f'<td><a href="reports/{fam}/stig-x86_64.html">x86_64</a> · <a href="reports/{fam}/stig-aarch64.html">arm64</a></td>'
+            f'<td><a href="sbom/{fam}/sbom-x86_64.spdx.json">x86_64</a> · <a href="sbom/{fam}/sbom-aarch64.spdx.json">arm64</a></td>'
+            "</tr>"
+        )
+    (site / "index.html").write_text(
+        "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\">\n"
+        "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n"
+        "<title>Pair AI - Node.js Base Images</title>\n"
+        "<style>\n"
+        "body{font-family:system-ui,-apple-system,sans-serif;max-width:1100px;margin:2rem auto;padding:0 1rem;color:#1f2328;line-height:1.5}\n"
+        "h1{font-size:1.8rem;margin-bottom:.5rem}\n"
+        "p.sub{color:#656d76;margin-top:0;margin-bottom:1.5rem}\n"
+        "table{border-collapse:collapse;width:100%;font-size:.9rem;margin:1rem 0}\n"
+        "th,td{border:1px solid #d0d7de;padding:.5rem .75rem;text-align:left;vertical-align:middle}\n"
+        "th{background:#f6f8fa}\n"
+        "code{font-size:.85rem;background:#f6f8fa;padding:2px 4px;border-radius:4px}\n"
+        "a{color:#0969da;text-decoration:none}\n"
+        "a:hover{text-decoration:underline}\n"
+        "</style>\n"
+        "</head><body>\n"
+        "<h1>Pair AI - Node.js Base Images</h1>\n"
+        "<p class=\"sub\">Hardened, multi-architecture (x86_64 / aarch64) Node.js base container images built with "
+        "Wolfi, apko and melange, with signed attestations and DISA STIG profile reports.</p>\n"
+        "<table>\n"
+        "<thead><tr><th>Image</th><th>Node.js</th><th>Release</th><th>STIG Compliance</th><th>Vulnerabilities</th>"
+        "<th>Size</th><th>STIG Reports</th><th>SBOMs</th></tr></thead>\n"
+        "<tbody>\n" + "\n".join(rows) + "\n</tbody>\n"
+        "</table>\n"
+        "</body></html>\n"
+    )
+
+
 def write_status(rec, site):
     family = rec["family"]
     stig = rec["scans"]["x86_64"]["stig"]
@@ -318,5 +377,7 @@ if __name__ == "__main__":
         print(notes(json.loads(pathlib.Path(sys.argv[2]).read_text())), end="")
     elif command == "pages":
         pages(sys.argv[2], sys.argv[3], archive_release="--no-archive" not in sys.argv[4:])
+    elif command == "index":
+        write_index(sys.argv[2])
     else:
         sys.exit(f"unknown command {command}")

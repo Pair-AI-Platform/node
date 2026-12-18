@@ -1,9 +1,10 @@
 name: Wolfi Watch
 
-# Every hour: works out which Wolfi package versions each image would get if it were built now, and
-# starts the release workflow as soon as that differs from the last check. A Wolfi fix therefore
-# reaches the images within about an hour; the release publishes only the images whose content
-# changed. The scheduled release every two hours stays as the safety net.
+# Every hour: works out which Wolfi package versions each image would get if it were built now
+# (scripts/wolfi-state.sh) and compares that with wolfi-state.txt on main. When it differs, it opens
+# (or refreshes) one pull request that updates wolfi-state.txt: the PR checks build, test and scan
+# every image with the new packages, wolfi-merge.yml merges it once they pass, and the merge starts
+# the release. A Wolfi fix therefore reaches the images, tested, within about an hour or two.
 on:
   schedule:
     - cron: '7 * * * *'
@@ -40,33 +41,70 @@ jobs:
           echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
 
       - name: Resolve the Wolfi Packages
-        id: state
         run: |
-          mkdir -p state
-          scripts/wolfi-state.sh > state/wolfi-state.txt
-          echo "hash=$(sha256sum state/wolfi-state.txt | cut -c1-32)" >> "$GITHUB_OUTPUT"
-          echo "$(wc -l < state/wolfi-state.txt) packages across all images"
+          scripts/wolfi-state.sh > wolfi-state.txt
+          echo "$(wc -l < wolfi-state.txt) packages across all images"
 
-      # The cache is only a marker: a hit means this exact package state was already seen
-      - name: Seen Before
-        id: seen
-        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+      # The same GitHub App as Renovate: unlike GITHUB_TOKEN, its pull requests start the PR checks
+      - name: App Token
+        id: app-token
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
         with:
-          path: state
-          key: wolfi-state-${{ steps.state.outputs.hash }}
-          lookup-only: true
+          client-id: ${{ vars.RENOVATE_APP_CLIENT_ID }}
+          private-key: ${{ secrets.RENOVATE_APP_PRIVATE_KEY }}
+          permission-contents: write
+          permission-pull-requests: write
 
-      - name: Start a Release
-        if: steps.seen.outputs.cache-hit != 'true'
+      # One branch, force-pushed: a newer change replaces the pending one
+      - name: Open the Update Pull Request
+        env:
+          GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          BRANCH: wolfi-watch/packages
+        run: |
+          if git diff --quiet -- wolfi-state.txt; then
+            echo "No Wolfi package changed"
+            exit 0
+          fi
+          # "name old -> new" per package (x86_64; aarch64 moves with it)
+          changes="$(git diff -U0 -- wolfi-state.txt | awk '
+            /^[-+][^-+]/ && $2 == "x86_64" { s = substr($1, 1, 1); n = $3
+              if (s == "-") old[n] = $4; else new[n] = $4 }
+            END { for (n in new) if (old[n] != new[n]) print "- `" n "` " (n in old ? old[n] : "(new)") " -> " new[n]
+                  for (n in old) if (!(n in new)) print "- `" n "` " old[n] " -> (removed)" }' | sort -u)"
+          git config user.name 'renovate-bot-updater[bot]'
+          git config user.email '350416368+renovate-bot-updater[bot]@users.noreply.github.com'
+          git switch -c "$BRANCH"
+          git add wolfi-state.txt
+          git commit -q -m "chore(wolfi): update Wolfi packages" -m "$changes"
+          git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "$BRANCH"
+          body="$(printf '%s\n\n%s\n' \
+            "Wolfi published new versions of packages in the images. The PR checks build, test and scan every image with them; wolfi-merge.yml merges this once they pass, and the merge starts the release." \
+            "$changes")"
+          if [ "$(gh pr view "$BRANCH" --repo "$GITHUB_REPOSITORY" --json state --jq .state 2>/dev/null)" = "OPEN" ]; then
+            gh pr edit "$BRANCH" --repo "$GITHUB_REPOSITORY" --body "$body"
+          else
+            gh pr create --repo "$GITHUB_REPOSITORY" --base main --head "$BRANCH" \
+              --title "chore(wolfi): update Wolfi packages" --body "$body"
+          fi
+
+      # Node.js 22 and 24 come from nodejs.org, not Wolfi: when nodejs.org has a newer release than
+      # a recipe, start Renovate now instead of waiting for its hourly run; its pull request goes
+      # through the same checks and its merge starts the release
+      - name: Check Node.js Upstream
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          echo "Wolfi packages changed; starting the release"
-          gh workflow run release.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME"
-
-      - name: Remember This State
-        if: steps.seen.outputs.cache-hit != 'true'
-        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-        with:
-          path: state
-          key: wolfi-state-${{ steps.state.outputs.hash }}
+          index="$(curl -fsSL --retry 3 https://nodejs.org/dist/index.json)"
+          behind=""
+          for recipe in melange/nodejs-*-upstream.yaml; do
+            current="$(sed -n 's/^  version: "\{0,1\}\([0-9.]*\)"\{0,1\}$/\1/p' "$recipe")"
+            latest="$(jq -r --arg m "v${current%%.*}." 'map(select(.version | startswith($m)))[0].version | ltrimstr("v")' <<<"$index")"
+            echo "$recipe: $current (nodejs.org: $latest)"
+            if [ "$latest" != "$current" ] && [ "$(printf '%s\n%s\n' "$current" "$latest" | sort -V | tail -1)" = "$latest" ]; then
+              behind="yes"
+            fi
+          done
+          if [ -n "$behind" ]; then
+            echo "A newer Node.js release is out; starting Renovate"
+            gh workflow run renovate.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME"
+          fi
