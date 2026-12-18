@@ -53,7 +53,7 @@
     },
     {
       "customType": "regex",
-      "description": "Package versions in the melange recipes, annotated with a '# renovate:' comment (Node.js 22 from nodejs.org)",
+      "description": "Package versions in the melange recipes, annotated with a '# renovate:' comment (Node.js 22 and 24 from nodejs.org)",
       "fileMatch": [
         "^melange/[^/]+\\.yaml$"
       ],
@@ -148,6 +148,22 @@
       ]
     },
     {
+      "description": "Node.js 24 from nodejs.org: newest 24.x as soon as it is released (security releases included), automerged once the images build, test and scan",
+      "matchFileNames": [
+        "melange/nodejs-24-upstream.yaml"
+      ],
+      "matchDepNames": [
+        "node"
+      ],
+      "allowedVersions": "<25",
+      "groupName": "nodejs 24 upstream",
+      "automerge": true,
+      "labels": [
+        "dependencies",
+        "nodejs"
+      ]
+    },
+    {
       "description": "Node.js 24 from Wolfi: newest 24.x patch release as soon as released, automerged once images build, test and scan",
       "matchDatasources": [
         "apk"
@@ -205,7 +221,7 @@
           "bash scripts/update-node-release-keys.sh"
         ],
         "fileFilters": [
-          "melange/nodejs-22-upstream/**"
+          "melange/nodejs-*-upstream/**"
         ],
         "executionMode": "branch"
       }

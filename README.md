@@ -223,8 +223,8 @@ oras discover --format tree "$IMAGE"
 
 ## Cryptography
 
-The Node.js 24 and 26 images use the OpenSSL that Wolfi ships (4.0), with its default settings;
-Node.js 22 uses the OpenSSL built into the official binary (3.5.x) ([details](docs/NODE-SOURCES.md)).
+The Node.js 26 image uses the OpenSSL that Wolfi ships (4.0), with its default settings;
+Node.js 22 and 24 use the OpenSSL built into the official binary (3.5.x) ([details](docs/NODE-SOURCES.md)).
 
 **Post-quantum key exchange.** With their default settings, Node.js 24 and 26 negotiate the hybrid
 group `X25519MLKEM768` (ML-KEM-768, FIPS 203, combined with X25519) in TLS 1.3, and their `crypto`
@@ -362,6 +362,7 @@ scripts/vuln-scan.sh node:22-amd64 out/vuln
 ```
 apko/nodejs-<major>[-dev].apko.yaml   image definitions
 melange/nodejs-22-upstream.yaml       Node.js 22 from nodejs.org, signature and checksum verified
+melange/nodejs-24-upstream.yaml       Node.js 24 from nodejs.org, signature and checksum verified
 keys/node-packages.rsa.pub            public key of the packages built here
 docs/NODE-SOURCES.md                  where each Node.js line comes from, and why
 scanner/stig-scanner.apko.yaml        the OpenSCAP scanner (Wolfi: openscap, chainguard-security-guide)
