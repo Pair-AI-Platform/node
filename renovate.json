@@ -196,21 +196,6 @@
       ]
     },
     {
-      "description": "npm from Wolfi: newest patch or minor release",
-      "matchDatasources": [
-        "apk"
-      ],
-      "matchDepNames": [
-        "npm"
-      ],
-      "groupName": "npm",
-      "automerge": true,
-      "labels": [
-        "dependencies",
-        "npm"
-      ]
-    },
-    {
       "description": "Node.js release keys: refresh the keyring for the new commit",
       "matchDepNames": [
         "https://github.com/nodejs/release-keys"

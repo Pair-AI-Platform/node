@@ -64,6 +64,28 @@ jobs:
           echo "Wolfi packages changed; starting the release"
           gh workflow run release.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME"
 
+      # Node.js 22 and 24 come from nodejs.org, not Wolfi: when nodejs.org has a newer release than
+      # a recipe, start Renovate now instead of waiting for its hourly run; its automerged pull
+      # request then starts the release
+      - name: Check Node.js Upstream
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          index="$(curl -fsSL --retry 3 https://nodejs.org/dist/index.json)"
+          behind=""
+          for recipe in melange/nodejs-*-upstream.yaml; do
+            current="$(sed -n 's/^  version: "\{0,1\}\([0-9.]*\)"\{0,1\}$/\1/p' "$recipe")"
+            latest="$(jq -r --arg m "v${current%%.*}." 'map(select(.version | startswith($m)))[0].version | ltrimstr("v")' <<<"$index")"
+            echo "$recipe: $current (nodejs.org: $latest)"
+            if [ "$latest" != "$current" ] && [ "$(printf '%s\n%s\n' "$current" "$latest" | sort -V | tail -1)" = "$latest" ]; then
+              behind="yes"
+            fi
+          done
+          if [ -n "$behind" ]; then
+            echo "A newer Node.js release is out; starting Renovate"
+            gh workflow run renovate.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME"
+          fi
+
       - name: Remember This State
         if: steps.seen.outputs.cache-hit != 'true'
         uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0

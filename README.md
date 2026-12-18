@@ -335,7 +335,7 @@ closest references are in two documents:
 
 | What | How |
 | :--- | :--- |
-| Packages inside the images (Node.js 24 and 26, OpenSSL, glibc, npm, …) | Not pinned. Every hour, `wolfi-watch.yml` resolves which Wolfi versions each image would get; as soon as anything changed, it starts the release, which publishes each image whose content changed. A Wolfi fix reaches the images within about an hour; the build every two hours stays as a safety net |
+| Packages inside the images (Node.js 26, OpenSSL, glibc, npm, pnpm, yarn, …) | Not pinned, npm and pnpm included: they resolve to the newest Wolfi package, next majors included. Every hour, `wolfi-watch.yml` resolves which Wolfi versions each image would get; as soon as anything changed, it starts the release, which publishes each image whose content changed. A Wolfi fix reaches the images within about an hour; the build every two hours stays as a safety net |
 | apko, OpenSCAP and Grype images, oras, cosign, GitHub Actions | Pinned by digest or version. [Renovate](renovate.json) opens a pull request, which is automerged once the builds, tests and scans pass |
 | Node.js 22 (official nodejs.org binaries) | Renovate tracks the nodejs.org releases and the Node.js release keys; the pull request is automerged once the images pass ([details](docs/NODE-SOURCES.md)) |
 | A new Node.js line | Add `apko/nodejs-<major>.apko.yaml` and `-dev.apko.yaml` |

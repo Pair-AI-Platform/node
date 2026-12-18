@@ -12,10 +12,11 @@ contents:
     - ca-certificates-bundle
     - tzdata
     - nodejs-24-upstream
-    # renovate: datasource=apk
-    - npm=12.0.2-r0
+    # npm and pnpm unpinned: Wolfi ships each major as its own package (npm-12, pnpm-12, ...), and
+    # these names resolve to the newest one, next majors included
+    - npm
     - yarn
-    - pnpm
+    - cmd:pnpm
     - busybox
     - bash
     - git
