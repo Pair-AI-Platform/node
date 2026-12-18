@@ -1,8 +1,8 @@
 {
   "family": "26-dev",
-  "release": "26.15.1-dev-20261218.766",
+  "release": "26.15.1-dev-20261218.768",
   "node": "26.15.1",
-  "digest": "sha256:a55aeb4be83a0c804c4a8d32a48214380ec2eca68663fa4edcd1322468aad278",
+  "digest": "sha256:b11d0600f641c0f56b8a9ee66975d8ecbc817c4f2c8cad93162b5b70c0bcb35c",
   "stig": {
     "x86_64": {
       "counts": {
@@ -26,17 +26,17 @@
   "vulnerabilities": {
     "x86_64": {
       "Critical": 0,
-      "High": 32,
-      "Medium": 27,
-      "Low": 4,
+      "High": 24,
+      "Medium": 7,
+      "Low": 3,
       "Negligible": 1,
       "Unknown": 0
     },
     "aarch64": {
       "Critical": 0,
-      "High": 32,
-      "Medium": 27,
-      "Low": 4,
+      "High": 24,
+      "Medium": 7,
+      "Low": 3,
       "Negligible": 1,
       "Unknown": 0
     }
@@ -44,21 +44,21 @@
   "sbom": {
     "x86_64": {
       "packages": 86,
-      "spdx_packages": 530
+      "spdx_packages": 1131
     },
     "aarch64": {
       "packages": 86,
-      "spdx_packages": 530
+      "spdx_packages": 1130
     }
   },
   "size": {
     "x86_64": {
-      "compressed": 288688149,
-      "installed": 784606095
+      "compressed": 309047400,
+      "installed": 813277517
     },
     "aarch64": {
-      "compressed": 273114050,
-      "installed": 844130043
+      "compressed": 291416023,
+      "installed": 860868711
     }
   },
   "key_packages": [
@@ -71,10 +71,10 @@
     "libstdc++-dev 16.2.0-r5",
     "libuv 1.53.0-r1",
     "nodejs-26 26.15.1-r0",
-    "npm 12.0.2-r0",
+    "npm-12 12.2.3-r5",
     "openssl-4.0-libcrypto 4.0.4-r6",
     "openssl-4.0-libssl 4.0.4-r6",
-    "pnpm-11.8 11.8.0-r6",
+    "pnpm-12 12.30.1-r0",
     "yarn 1.22.22-r9"
   ]
 }
