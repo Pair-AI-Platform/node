@@ -16,6 +16,8 @@ on:
       # Node.js 22 from nodejs.org: Renovate's version and release-key updates land here
       - 'melange/**'
       - 'keys/**'
+      # Wolfi package updates, merged from wolfi-watch.yml's pull request
+      - 'wolfi-state.txt'
       - 'scripts/**'
       - '.github/workflows/build.yml'
       - '.github/workflows/release.yml'
