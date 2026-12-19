@@ -29,10 +29,22 @@ jobs:
         with:
           persist-credentials: false
 
+      # The download from GitHub sometimes stalls (curl exit 28 after minutes, mostly on the arm64
+      # runners): give it 3 minutes, then try once more
       - name: Install cosign
+        id: cosign
+        continue-on-error: true
+        timeout-minutes: 3
         uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
         with:
           # renovate: datasource=github-releases depName=sigstore/cosign
+          cosign-release: v3.1.7
+
+      - name: Install cosign (Retry)
+        if: steps.cosign.outcome == 'failure'
+        timeout-minutes: 5
+        uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
+        with:
           cosign-release: v3.1.7
 
       - name: Install apko
