@@ -87,6 +87,7 @@ jobs:
         timeout-minutes: 5
         uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
         with:
+          # renovate: datasource=github-releases depName=sigstore/cosign
           cosign-release: v3.1.7
 
       - name: Install melange
@@ -176,6 +177,7 @@ jobs:
         timeout-minutes: 5
         uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
         with:
+          # renovate: datasource=github-releases depName=sigstore/cosign
           cosign-release: v3.1.7
 
       # apko from its GitHub release, verified (scripts/install-tools.sh)
@@ -319,6 +321,7 @@ jobs:
         timeout-minutes: 5
         uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
         with:
+          # renovate: datasource=github-releases depName=sigstore/cosign
           cosign-release: v3.1.7
 
       - name: Install apko
