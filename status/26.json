@@ -26,7 +26,7 @@
   "vulnerabilities": {
     "x86_64": {
       "Critical": 0,
-      "High": 3,
+      "High": 1,
       "Medium": 0,
       "Low": 1,
       "Negligible": 0,
@@ -34,7 +34,7 @@
     },
     "aarch64": {
       "Critical": 0,
-      "High": 3,
+      "High": 1,
       "Medium": 0,
       "Low": 1,
       "Negligible": 0,
@@ -54,7 +54,7 @@
   "size": {
     "x86_64": {
       "compressed": 58839282,
-      "installed": 163602494
+      "installed": 163605710
     },
     "aarch64": {
       "compressed": 56780864,
