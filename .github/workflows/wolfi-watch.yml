@@ -29,7 +29,20 @@ jobs:
         with:
           persist-credentials: false
 
+      # The download from GitHub sometimes stalls (curl exit 28 after minutes, mostly on the arm64
+      # runners): give it 3 minutes, then try once more
       - name: Install cosign
+        id: cosign
+        continue-on-error: true
+        timeout-minutes: 3
+        uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
+        with:
+          # renovate: datasource=github-releases depName=sigstore/cosign
+          cosign-release: v3.1.7
+
+      - name: Install cosign (Retry)
+        if: steps.cosign.outcome == 'failure'
+        timeout-minutes: 5
         uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
         with:
           # renovate: datasource=github-releases depName=sigstore/cosign
@@ -61,11 +74,13 @@ jobs:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
           BRANCH: wolfi-watch/packages
         run: |
-          if git diff --quiet -- wolfi-state.txt; then
+          # status, not diff: the very first state is a new (untracked) file
+          if [ -z "$(git status --porcelain -- wolfi-state.txt)" ]; then
             echo "No Wolfi package changed"
             exit 0
           fi
           # "name old -> new" per package (x86_64; aarch64 moves with it)
+          git add -N wolfi-state.txt
           changes="$(git diff -U0 -- wolfi-state.txt | awk '
             /^[-+][^-+]/ && $2 == "x86_64" { s = substr($1, 1, 1); n = $3
               if (s == "-") old[n] = $4; else new[n] = $4 }

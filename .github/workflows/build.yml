@@ -23,6 +23,12 @@ on:
         description: Publish, sign and attest the images that changed
         type: boolean
         default: false
+      hold_changes:
+        description: >-
+          Publish nothing new: refresh the status of the unchanged images only, and leave a changed
+          image to the tested pull request of wolfi-watch.yml (the scheduled release)
+        type: boolean
+        default: false
     outputs:
       images:
         description: JSON list of the images (scripts/plan.py)
@@ -71,7 +77,20 @@ jobs:
         with:
           persist-credentials: false
 
+      # The download from GitHub sometimes stalls (curl exit 28 after minutes, mostly on the arm64
+      # runners): give it 3 minutes, then try once more
       - name: Install cosign
+        id: cosign
+        continue-on-error: true
+        timeout-minutes: 3
+        uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
+        with:
+          # renovate: datasource=github-releases depName=sigstore/cosign
+          cosign-release: v3.1.7
+
+      - name: Install cosign (Retry)
+        if: steps.cosign.outcome == 'failure'
+        timeout-minutes: 5
         uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
         with:
           # renovate: datasource=github-releases depName=sigstore/cosign
@@ -148,7 +167,20 @@ jobs:
         with:
           persist-credentials: false
 
+      # The download from GitHub sometimes stalls (curl exit 28 after minutes, mostly on the arm64
+      # runners): give it 3 minutes, then try once more
       - name: Install cosign
+        id: cosign
+        continue-on-error: true
+        timeout-minutes: 3
+        uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
+        with:
+          # renovate: datasource=github-releases depName=sigstore/cosign
+          cosign-release: v3.1.7
+
+      - name: Install cosign (Retry)
+        if: steps.cosign.outcome == 'failure'
+        timeout-minutes: 5
         uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
         with:
           # renovate: datasource=github-releases depName=sigstore/cosign
@@ -279,7 +311,20 @@ jobs:
           # renovate: datasource=github-releases depName=oras-project/oras
           version: 1.3.6
 
+      # The download from GitHub sometimes stalls (curl exit 28 after minutes, mostly on the arm64
+      # runners): give it 3 minutes, then try once more
       - name: Install cosign
+        id: cosign
+        continue-on-error: true
+        timeout-minutes: 3
+        uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
+        with:
+          # renovate: datasource=github-releases depName=sigstore/cosign
+          cosign-release: v3.1.7
+
+      - name: Install cosign (Retry)
+        if: steps.cosign.outcome == 'failure'
+        timeout-minutes: 5
         uses: sigstore/cosign-installer@881c63bd87e38389154debd8331404ce7ca8a3ab # v4.1.4
         with:
           # renovate: datasource=github-releases depName=sigstore/cosign
@@ -370,6 +415,10 @@ jobs:
           if [ "$current" = "$INDEX" ]; then
             echo "::notice::$IMAGE:$FAMILY is unchanged ($INDEX); nothing to publish"
             echo "changed=false" >> "$GITHUB_OUTPUT"
+          elif [ "${{ inputs.hold_changes }}" = true ]; then
+            # Neither true nor false: every publish and status step below is skipped
+            echo "::notice::$IMAGE:$FAMILY changed; held for the wolfi-watch pull request"
+            echo "changed=held" >> "$GITHUB_OUTPUT"
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi

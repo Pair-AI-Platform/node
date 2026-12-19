@@ -1,8 +1,10 @@
 name: Release
 
-# Rebuilds every image every two hours (Wolfi publishes fixes continuously) and on every change to main, and
-# publishes the images whose content changed (see build.yml). Each published image gets a GitHub
-# release with its changelog and scan results, and its status (STIG score, vulnerabilities, latest
+# On every change to main: rebuilds every image and publishes the ones whose content changed (see
+# build.yml). Package updates reach main only through tested pull requests (Renovate, and
+# wolfi-watch.yml for Wolfi). Every two hours it also rebuilds and rescans everything, but only to
+# refresh the status of the unchanged images: an image that changed is held for the pull request.
+# Each published image gets a GitHub release with its changelog and scan results, and its status (STIG score, vulnerabilities, latest
 # tag) is written to GitHub Pages for the README badges. Five versions per image are kept, in GHCR
 # and as GitHub releases.
 on:
@@ -40,6 +42,8 @@ jobs:
     uses: ./.github/workflows/build.yml
     with:
       publish: true
+      # The scheduled run publishes nothing new: Wolfi changes go through wolfi-watch.yml's pull request
+      hold_changes: ${{ github.event_name == 'schedule' }}
     secrets: inherit
 
   # Runs even when some images failed to publish, so the ones that did are released. Only records
