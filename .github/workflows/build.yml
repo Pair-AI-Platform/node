@@ -23,6 +23,12 @@ on:
         description: Publish, sign and attest the images that changed
         type: boolean
         default: false
+      hold_changes:
+        description: >-
+          Publish nothing new: refresh the status of the unchanged images only, and leave a changed
+          image to the tested pull request of wolfi-watch.yml (the scheduled release)
+        type: boolean
+        default: false
     outputs:
       images:
         description: JSON list of the images (scripts/plan.py)
@@ -409,6 +415,10 @@ jobs:
           if [ "$current" = "$INDEX" ]; then
             echo "::notice::$IMAGE:$FAMILY is unchanged ($INDEX); nothing to publish"
             echo "changed=false" >> "$GITHUB_OUTPUT"
+          elif [ "${{ inputs.hold_changes }}" = true ]; then
+            # Neither true nor false: every publish and status step below is skipped
+            echo "::notice::$IMAGE:$FAMILY changed; held for the wolfi-watch pull request"
+            echo "changed=held" >> "$GITHUB_OUTPUT"
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
