@@ -1,8 +1,8 @@
 {
   "family": "24-dev",
-  "release": "24.24.0-dev-20261219.773",
+  "release": "24.24.0-dev-20261219.778",
   "node": "24.24.0",
-  "digest": "sha256:b6ab7113c5316d791c1d62ebe75e1e3729a412a730a23d0f5003c0488cfcb122",
+  "digest": "sha256:0360730db74042151fdcc9c72778d254d2f5b4f5bbc431b852c2407dc98ecd28",
   "stig": {
     "x86_64": {
       "counts": {
@@ -44,21 +44,21 @@
   "sbom": {
     "x86_64": {
       "packages": 82,
-      "spdx_packages": 1111
+      "spdx_packages": 1109
     },
     "aarch64": {
       "packages": 82,
-      "spdx_packages": 1110
+      "spdx_packages": 1108
     }
   },
   "size": {
     "x86_64": {
-      "compressed": 320275328,
-      "installed": 864379249
+      "compressed": 320275121,
+      "installed": 864377723
     },
     "aarch64": {
-      "compressed": 302988788,
-      "installed": 905667344
+      "compressed": 302988718,
+      "installed": 905665817
     }
   },
   "key_packages": [
