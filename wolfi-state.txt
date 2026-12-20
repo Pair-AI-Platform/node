@@ -87,7 +87,7 @@ nodejs-22-dev aarch64 mpdecimal 4.0.1-r7
 nodejs-22-dev aarch64 mpfr 4.2.2-r6
 nodejs-22-dev aarch64 ncurses 6.6.20261219-r0
 nodejs-22-dev aarch64 ncurses-terminfo-base 6.6.20261219-r0
-nodejs-22-dev aarch64 nghttp3 1.19.0-r1
+nodejs-22-dev aarch64 nghttp3 1.20.0-r0
 nodejs-22-dev aarch64 ngtcp2 1.26.0-r1
 nodejs-22-dev aarch64 node-gyp 13.2.0-r1
 nodejs-22-dev aarch64 nodejs-26 26.15.1-r0
@@ -173,7 +173,7 @@ nodejs-22-dev x86_64 mpdecimal 4.0.1-r7
 nodejs-22-dev x86_64 mpfr 4.2.2-r6
 nodejs-22-dev x86_64 ncurses 6.6.20261219-r0
 nodejs-22-dev x86_64 ncurses-terminfo-base 6.6.20261219-r0
-nodejs-22-dev x86_64 nghttp3 1.19.0-r1
+nodejs-22-dev x86_64 nghttp3 1.20.0-r0
 nodejs-22-dev x86_64 ngtcp2 1.26.0-r1
 nodejs-22-dev x86_64 node-gyp 13.2.0-r1
 nodejs-22-dev x86_64 nodejs-26 26.15.1-r0
@@ -285,7 +285,7 @@ nodejs-24-dev aarch64 mpdecimal 4.0.1-r7
 nodejs-24-dev aarch64 mpfr 4.2.2-r6
 nodejs-24-dev aarch64 ncurses 6.6.20261219-r0
 nodejs-24-dev aarch64 ncurses-terminfo-base 6.6.20261219-r0
-nodejs-24-dev aarch64 nghttp3 1.19.0-r1
+nodejs-24-dev aarch64 nghttp3 1.20.0-r0
 nodejs-24-dev aarch64 ngtcp2 1.26.0-r1
 nodejs-24-dev aarch64 node-gyp 13.2.0-r1
 nodejs-24-dev aarch64 nodejs-26 26.15.1-r0
@@ -371,7 +371,7 @@ nodejs-24-dev x86_64 mpdecimal 4.0.1-r7
 nodejs-24-dev x86_64 mpfr 4.2.2-r6
 nodejs-24-dev x86_64 ncurses 6.6.20261219-r0
 nodejs-24-dev x86_64 ncurses-terminfo-base 6.6.20261219-r0
-nodejs-24-dev x86_64 nghttp3 1.19.0-r1
+nodejs-24-dev x86_64 nghttp3 1.20.0-r0
 nodejs-24-dev x86_64 ngtcp2 1.26.0-r1
 nodejs-24-dev x86_64 node-gyp 13.2.0-r1
 nodejs-24-dev x86_64 nodejs-26 26.15.1-r0
@@ -521,7 +521,7 @@ nodejs-26-dev aarch64 mpdecimal 4.0.1-r7
 nodejs-26-dev aarch64 mpfr 4.2.2-r6
 nodejs-26-dev aarch64 ncurses 6.6.20261219-r0
 nodejs-26-dev aarch64 ncurses-terminfo-base 6.6.20261219-r0
-nodejs-26-dev aarch64 nghttp3 1.19.0-r1
+nodejs-26-dev aarch64 nghttp3 1.20.0-r0
 nodejs-26-dev aarch64 ngtcp2 1.26.0-r1
 nodejs-26-dev aarch64 node-gyp 13.2.0-r1
 nodejs-26-dev aarch64 nodejs-26 26.15.1-r0
@@ -607,7 +607,7 @@ nodejs-26-dev x86_64 mpdecimal 4.0.1-r7
 nodejs-26-dev x86_64 mpfr 4.2.2-r6
 nodejs-26-dev x86_64 ncurses 6.6.20261219-r0
 nodejs-26-dev x86_64 ncurses-terminfo-base 6.6.20261219-r0
-nodejs-26-dev x86_64 nghttp3 1.19.0-r1
+nodejs-26-dev x86_64 nghttp3 1.20.0-r0
 nodejs-26-dev x86_64 ngtcp2 1.26.0-r1
 nodejs-26-dev x86_64 node-gyp 13.2.0-r1
 nodejs-26-dev x86_64 nodejs-26 26.15.1-r0
