@@ -1,8 +1,8 @@
 {
   "family": "26",
-  "release": "26.15.1-20261220.788",
+  "release": "26.15.1-20261221.814",
   "node": "26.15.1",
-  "digest": "sha256:9589a89fdc869b75ee607e3597113122217dd68c259679277075ed5406cc3f6c",
+  "digest": "sha256:e60f191352ece708dfcc9ca4374d0c7572cbe3c2537af848918ed5ea58935fcb",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,17 +53,17 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 58839632,
-      "installed": 163602703
+      "compressed": 58780960,
+      "installed": 163606847
     },
     "aarch64": {
-      "compressed": 56775750,
+      "compressed": 56775184,
       "installed": 165587862
     }
   },
   "key_packages": [
     "ca-certificates-bundle 20261118-r0",
-    "glibc-2.44 2.44-r38",
+    "glibc-2.44 2.44-r39",
     "libicu79 79.1-r3",
     "libstdc++ 16.2.0-r5",
     "libuv 1.53.0-r1",

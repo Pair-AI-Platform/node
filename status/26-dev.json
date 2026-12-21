@@ -1,8 +1,8 @@
 {
   "family": "26-dev",
-  "release": "26.15.1-dev-20261221.807",
+  "release": "26.15.1-dev-20261221.814",
   "node": "26.15.1",
-  "digest": "sha256:14b7b0fc43605ca09bfe22a6e40a812a786e8b18ba89f7495bb8b825e6038961",
+  "digest": "sha256:87194385420c6266731f55d396b6325b0f9259880b28bfcdad9c494bd8a42296",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,19 +53,19 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 309003751,
-      "installed": 813360228
+      "compressed": 308999532,
+      "installed": 813361235
     },
     "aarch64": {
-      "compressed": 291430644,
-      "installed": 860909348
+      "compressed": 291393440,
+      "installed": 860910164
     }
   },
   "key_packages": [
     "ca-certificates-bundle 20261118-r0",
-    "glibc-2.44 2.44-r38",
-    "glibc-2.44-dev 2.44-r38",
-    "glibc-2.44-iconv-common 2.44-r38",
+    "glibc-2.44 2.44-r39",
+    "glibc-2.44-dev 2.44-r39",
+    "glibc-2.44-iconv-common 2.44-r39",
     "libicu79 79.1-r3",
     "libstdc++ 16.2.0-r5",
     "libstdc++-dev 16.2.0-r5",
