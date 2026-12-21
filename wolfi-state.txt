@@ -79,7 +79,7 @@ nodejs-22-dev aarch64 libverto 0.3.2-r12
 nodejs-22-dev aarch64 libxcrypt 4.5.2-r8
 nodejs-22-dev aarch64 libxcrypt-dev 4.5.2-r8
 nodejs-22-dev aarch64 libzstd1 1.6.0-r0
-nodejs-22-dev aarch64 linux-headers 7.3.10-r0
+nodejs-22-dev aarch64 linux-headers 7.4-r0
 nodejs-22-dev aarch64 lmdb 0.9.35-r4
 nodejs-22-dev aarch64 make 4.4.1-r16
 nodejs-22-dev aarch64 mpc 1.4.1-r4
@@ -165,7 +165,7 @@ nodejs-22-dev x86_64 libverto 0.3.2-r12
 nodejs-22-dev x86_64 libxcrypt 4.5.2-r8
 nodejs-22-dev x86_64 libxcrypt-dev 4.5.2-r8
 nodejs-22-dev x86_64 libzstd1 1.6.0-r0
-nodejs-22-dev x86_64 linux-headers 7.3.10-r0
+nodejs-22-dev x86_64 linux-headers 7.4-r0
 nodejs-22-dev x86_64 lmdb 0.9.35-r4
 nodejs-22-dev x86_64 make 4.4.1-r16
 nodejs-22-dev x86_64 mpc 1.4.1-r4
@@ -277,7 +277,7 @@ nodejs-24-dev aarch64 libverto 0.3.2-r12
 nodejs-24-dev aarch64 libxcrypt 4.5.2-r8
 nodejs-24-dev aarch64 libxcrypt-dev 4.5.2-r8
 nodejs-24-dev aarch64 libzstd1 1.6.0-r0
-nodejs-24-dev aarch64 linux-headers 7.3.10-r0
+nodejs-24-dev aarch64 linux-headers 7.4-r0
 nodejs-24-dev aarch64 lmdb 0.9.35-r4
 nodejs-24-dev aarch64 make 4.4.1-r16
 nodejs-24-dev aarch64 mpc 1.4.1-r4
@@ -363,7 +363,7 @@ nodejs-24-dev x86_64 libverto 0.3.2-r12
 nodejs-24-dev x86_64 libxcrypt 4.5.2-r8
 nodejs-24-dev x86_64 libxcrypt-dev 4.5.2-r8
 nodejs-24-dev x86_64 libzstd1 1.6.0-r0
-nodejs-24-dev x86_64 linux-headers 7.3.10-r0
+nodejs-24-dev x86_64 linux-headers 7.4-r0
 nodejs-24-dev x86_64 lmdb 0.9.35-r4
 nodejs-24-dev x86_64 make 4.4.1-r16
 nodejs-24-dev x86_64 mpc 1.4.1-r4
@@ -513,7 +513,7 @@ nodejs-26-dev aarch64 libverto 0.3.2-r12
 nodejs-26-dev aarch64 libxcrypt 4.5.2-r8
 nodejs-26-dev aarch64 libxcrypt-dev 4.5.2-r8
 nodejs-26-dev aarch64 libzstd1 1.6.0-r0
-nodejs-26-dev aarch64 linux-headers 7.3.10-r0
+nodejs-26-dev aarch64 linux-headers 7.4-r0
 nodejs-26-dev aarch64 lmdb 0.9.35-r4
 nodejs-26-dev aarch64 make 4.4.1-r16
 nodejs-26-dev aarch64 mpc 1.4.1-r4
@@ -599,7 +599,7 @@ nodejs-26-dev x86_64 libverto 0.3.2-r12
 nodejs-26-dev x86_64 libxcrypt 4.5.2-r8
 nodejs-26-dev x86_64 libxcrypt-dev 4.5.2-r8
 nodejs-26-dev x86_64 libzstd1 1.6.0-r0
-nodejs-26-dev x86_64 linux-headers 7.3.10-r0
+nodejs-26-dev x86_64 linux-headers 7.4-r0
 nodejs-26-dev x86_64 lmdb 0.9.35-r4
 nodejs-26-dev x86_64 make 4.4.1-r16
 nodejs-26-dev x86_64 mpc 1.4.1-r4
