@@ -65,7 +65,7 @@ nodejs-22-dev aarch64 libgomp 16.2.0-r5
 nodejs-22-dev aarch64 libicu79 79.1-r3
 nodejs-22-dev aarch64 libidn2 2.3.8-r13
 nodejs-22-dev aarch64 libldap-2.7 2.7.2-r2
-nodejs-22-dev aarch64 libnghttp2-14 1.71.0-r2
+nodejs-22-dev aarch64 libnghttp2-14 1.72.0-r0
 nodejs-22-dev aarch64 libpcre2-8-0 10.50-r0
 nodejs-22-dev aarch64 libpkgconf8 3.0.11-r1
 nodejs-22-dev aarch64 libpsl 0.23.3-r5
@@ -151,7 +151,7 @@ nodejs-22-dev x86_64 libgomp 16.2.0-r5
 nodejs-22-dev x86_64 libicu79 79.1-r3
 nodejs-22-dev x86_64 libidn2 2.3.8-r13
 nodejs-22-dev x86_64 libldap-2.7 2.7.2-r2
-nodejs-22-dev x86_64 libnghttp2-14 1.71.0-r2
+nodejs-22-dev x86_64 libnghttp2-14 1.72.0-r0
 nodejs-22-dev x86_64 libpcre2-8-0 10.50-r0
 nodejs-22-dev x86_64 libpkgconf8 3.0.11-r1
 nodejs-22-dev x86_64 libpsl 0.23.3-r5
@@ -263,7 +263,7 @@ nodejs-24-dev aarch64 libgomp 16.2.0-r5
 nodejs-24-dev aarch64 libicu79 79.1-r3
 nodejs-24-dev aarch64 libidn2 2.3.8-r13
 nodejs-24-dev aarch64 libldap-2.7 2.7.2-r2
-nodejs-24-dev aarch64 libnghttp2-14 1.71.0-r2
+nodejs-24-dev aarch64 libnghttp2-14 1.72.0-r0
 nodejs-24-dev aarch64 libpcre2-8-0 10.50-r0
 nodejs-24-dev aarch64 libpkgconf8 3.0.11-r1
 nodejs-24-dev aarch64 libpsl 0.23.3-r5
@@ -349,7 +349,7 @@ nodejs-24-dev x86_64 libgomp 16.2.0-r5
 nodejs-24-dev x86_64 libicu79 79.1-r3
 nodejs-24-dev x86_64 libidn2 2.3.8-r13
 nodejs-24-dev x86_64 libldap-2.7 2.7.2-r2
-nodejs-24-dev x86_64 libnghttp2-14 1.71.0-r2
+nodejs-24-dev x86_64 libnghttp2-14 1.72.0-r0
 nodejs-24-dev x86_64 libpcre2-8-0 10.50-r0
 nodejs-24-dev x86_64 libpkgconf8 3.0.11-r1
 nodejs-24-dev x86_64 libpsl 0.23.3-r5
@@ -412,7 +412,7 @@ nodejs-26 aarch64 libbrotlienc1 1.2.1-r4
 nodejs-26 aarch64 libcrypt1-2.44 2.44-r39
 nodejs-26 aarch64 libgcc 16.2.0-r5
 nodejs-26 aarch64 libicu79 79.1-r3
-nodejs-26 aarch64 libnghttp2-14 1.71.0-r2
+nodejs-26 aarch64 libnghttp2-14 1.72.0-r0
 nodejs-26 aarch64 libstdc++ 16.2.0-r5
 nodejs-26 aarch64 libuv 1.53.0-r1
 nodejs-26 aarch64 libxcrypt 4.5.2-r8
@@ -444,7 +444,7 @@ nodejs-26 x86_64 libbrotlienc1 1.2.1-r4
 nodejs-26 x86_64 libcrypt1-2.44 2.44-r39
 nodejs-26 x86_64 libgcc 16.2.0-r5
 nodejs-26 x86_64 libicu79 79.1-r3
-nodejs-26 x86_64 libnghttp2-14 1.71.0-r2
+nodejs-26 x86_64 libnghttp2-14 1.72.0-r0
 nodejs-26 x86_64 libstdc++ 16.2.0-r5
 nodejs-26 x86_64 libuv 1.53.0-r1
 nodejs-26 x86_64 libxcrypt 4.5.2-r8
@@ -499,7 +499,7 @@ nodejs-26-dev aarch64 libgomp 16.2.0-r5
 nodejs-26-dev aarch64 libicu79 79.1-r3
 nodejs-26-dev aarch64 libidn2 2.3.8-r13
 nodejs-26-dev aarch64 libldap-2.7 2.7.2-r2
-nodejs-26-dev aarch64 libnghttp2-14 1.71.0-r2
+nodejs-26-dev aarch64 libnghttp2-14 1.72.0-r0
 nodejs-26-dev aarch64 libpcre2-8-0 10.50-r0
 nodejs-26-dev aarch64 libpkgconf8 3.0.11-r1
 nodejs-26-dev aarch64 libpsl 0.23.3-r5
@@ -585,7 +585,7 @@ nodejs-26-dev x86_64 libgomp 16.2.0-r5
 nodejs-26-dev x86_64 libicu79 79.1-r3
 nodejs-26-dev x86_64 libidn2 2.3.8-r13
 nodejs-26-dev x86_64 libldap-2.7 2.7.2-r2
-nodejs-26-dev x86_64 libnghttp2-14 1.71.0-r2
+nodejs-26-dev x86_64 libnghttp2-14 1.72.0-r0
 nodejs-26-dev x86_64 libpcre2-8-0 10.50-r0
 nodejs-26-dev x86_64 libpkgconf8 3.0.11-r1
 nodejs-26-dev x86_64 libpsl 0.23.3-r5
