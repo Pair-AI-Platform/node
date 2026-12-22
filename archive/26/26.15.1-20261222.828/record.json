@@ -1,0 +1,229 @@
+{
+  "family": "26",
+  "flavor": "runtime",
+  "image": "ghcr.io/pair-ai-platform/node",
+  "release": "26.15.1-20261222.828",
+  "floating": [
+    "26",
+    "26.15",
+    "26.15.1",
+    "latest"
+  ],
+  "digest": "sha256:f3ae14ec2723f3b32a087f8b34de00fb4d7648fa3cd48610f63714b2fe385641",
+  "node": "26.15.1",
+  "first_release": false,
+  "key_packages": [
+    "ca-certificates-bundle 20261118-r0",
+    "glibc-2.44 2.44-r39",
+    "libicu79 79.1-r3",
+    "libstdc++ 16.2.0-r5",
+    "libuv 1.53.0-r1",
+    "nodejs-26 26.15.1-r0",
+    "openssl-4.0-libcrypto 4.0.5_git20261222-r0",
+    "openssl-4.0-libssl 4.0.5_git20261222-r0"
+  ],
+  "packages": {
+    "added": [],
+    "removed": [],
+    "updated": [
+      [
+        "openssl-4.0-libcrypto",
+        "4.0.4-r6",
+        "4.0.5_git20261222-r0"
+      ],
+      [
+        "openssl-4.0-libssl",
+        "4.0.4-r6",
+        "4.0.5_git20261222-r0"
+      ]
+    ]
+  },
+  "scans": {
+    "x86_64": {
+      "digest": "sha256:1f05a67ad95d8a41ed292fb8149117a9cee7b1f200b4bc09c0411b0395289fe1",
+      "sbom": {
+        "packages": 32,
+        "spdx_packages": 120
+      },
+      "size": {
+        "compressed": 58836727,
+        "installed": 163615162
+      },
+      "stig": {
+        "profile": "chainguard-security-guide ssg-chainguard-gpos-ds.xml (DISA GPOS SRG), xccdf_basic_profile_.check",
+        "counts": {
+          "notapplicable": 107,
+          "fail": 6,
+          "pass": 85
+        },
+        "applicable": 91,
+        "score": 93.4,
+        "failed": [
+          {
+            "rule": "SV-203649r971535_rule",
+            "title": "The operating system must use mechanisms meeting the requirements of applicable federal laws, Executive orders, directives, policies, regulations, standards, and guidance for authentication to a cryptographic module.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203739r987791_rule",
+            "title": "The operating system must implement NSA-approved cryptography to protect classified information in accordance with applicable federal laws, Executive Orders, directives, policies, regulations, and standards.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203750r958912_rule",
+            "title": "The operating system must maintain the confidentiality and integrity of information during preparation for transmission.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203751r958914_rule",
+            "title": "The operating system must maintain the confidentiality and integrity of information during reception.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203776r959006_rule",
+            "title": "The operating system must implement NIST FIPS-validated cryptography for the following: to provision digital signatures, to generate cryptographic hashes, and to protect unclassified information requiring confidentiality and cryptographic protection in accordance with applicable federal laws, Executive Orders, directives, policies, regulations, and standards.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-263659r982563_rule",
+            "title": "The operating system must include only approved trust anchors in trust stores or certificate stores managed by the organization.",
+            "result": "fail"
+          }
+        ]
+      },
+      "vulnerabilities": {
+        "scanner": "grype",
+        "total": 2,
+        "counts": {
+          "Critical": 0,
+          "High": 1,
+          "Medium": 0,
+          "Low": 1,
+          "Negligible": 0,
+          "Unknown": 0
+        },
+        "fixable": {
+          "Critical": 0,
+          "High": 0,
+          "Medium": 0,
+          "Low": 0,
+          "Negligible": 0,
+          "Unknown": 0
+        },
+        "findings": [
+          {
+            "id": "CVE-2026-146837",
+            "severity": "High",
+            "package": "glibc-2.44",
+            "version": "2.44-r39",
+            "fixed_in": [],
+            "source": "glibc-2.44 2.44-r39",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146837"
+          },
+          {
+            "id": "CVE-2026-145112",
+            "severity": "Low",
+            "package": "glibc-2.44",
+            "version": "2.44-r39",
+            "fixed_in": [],
+            "source": "glibc-2.44 2.44-r39",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145112"
+          }
+        ]
+      }
+    },
+    "aarch64": {
+      "digest": "sha256:732b1a8799e563cf699060a51e5d7b6d51595078e9615fe6a758682a5257a591",
+      "sbom": {
+        "packages": 32,
+        "spdx_packages": 120
+      },
+      "size": {
+        "compressed": 56821082,
+        "installed": 165652752
+      },
+      "stig": {
+        "profile": "chainguard-security-guide ssg-chainguard-gpos-ds.xml (DISA GPOS SRG), xccdf_basic_profile_.check",
+        "counts": {
+          "notapplicable": 107,
+          "fail": 6,
+          "pass": 85
+        },
+        "applicable": 91,
+        "score": 93.4,
+        "failed": [
+          {
+            "rule": "SV-203649r971535_rule",
+            "title": "The operating system must use mechanisms meeting the requirements of applicable federal laws, Executive orders, directives, policies, regulations, standards, and guidance for authentication to a cryptographic module.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203739r987791_rule",
+            "title": "The operating system must implement NSA-approved cryptography to protect classified information in accordance with applicable federal laws, Executive Orders, directives, policies, regulations, and standards.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203750r958912_rule",
+            "title": "The operating system must maintain the confidentiality and integrity of information during preparation for transmission.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203751r958914_rule",
+            "title": "The operating system must maintain the confidentiality and integrity of information during reception.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-203776r959006_rule",
+            "title": "The operating system must implement NIST FIPS-validated cryptography for the following: to provision digital signatures, to generate cryptographic hashes, and to protect unclassified information requiring confidentiality and cryptographic protection in accordance with applicable federal laws, Executive Orders, directives, policies, regulations, and standards.",
+            "result": "fail"
+          },
+          {
+            "rule": "SV-263659r982563_rule",
+            "title": "The operating system must include only approved trust anchors in trust stores or certificate stores managed by the organization.",
+            "result": "fail"
+          }
+        ]
+      },
+      "vulnerabilities": {
+        "scanner": "grype",
+        "total": 2,
+        "counts": {
+          "Critical": 0,
+          "High": 1,
+          "Medium": 0,
+          "Low": 1,
+          "Negligible": 0,
+          "Unknown": 0
+        },
+        "fixable": {
+          "Critical": 0,
+          "High": 0,
+          "Medium": 0,
+          "Low": 0,
+          "Negligible": 0,
+          "Unknown": 0
+        },
+        "findings": [
+          {
+            "id": "CVE-2026-146837",
+            "severity": "High",
+            "package": "glibc-2.44",
+            "version": "2.44-r39",
+            "fixed_in": [],
+            "source": "glibc-2.44 2.44-r39",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-146837"
+          },
+          {
+            "id": "CVE-2026-145112",
+            "severity": "Low",
+            "package": "glibc-2.44",
+            "version": "2.44-r39",
+            "fixed_in": [],
+            "source": "glibc-2.44 2.44-r39",
+            "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-145112"
+          }
+        ]
+      }
+    }
+  }
+}

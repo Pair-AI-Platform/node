@@ -1,8 +1,8 @@
 {
   "family": "26-dev",
-  "release": "26.15.1-dev-20261221.817",
+  "release": "26.15.1-dev-20261222.828",
   "node": "26.15.1",
-  "digest": "sha256:265ef4fd9b5a2323345a2f88c0239115148e02a6888567c065ccff362042173d",
+  "digest": "sha256:36bb2f6531ea30beeff538933d1f0c0e68bbf297608953d10abb5b92c343355a",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,12 +53,12 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 309237690,
-      "installed": 813532742
+      "compressed": 309235683,
+      "installed": 813528881
     },
     "aarch64": {
-      "compressed": 291605679,
-      "installed": 861243044
+      "compressed": 291609467,
+      "installed": 861243472
     }
   },
   "key_packages": [
@@ -72,8 +72,8 @@
     "libuv 1.53.0-r1",
     "nodejs-26 26.15.1-r0",
     "npm-12 12.2.3-r5",
-    "openssl-4.0-libcrypto 4.0.4-r6",
-    "openssl-4.0-libssl 4.0.4-r6",
+    "openssl-4.0-libcrypto 4.0.5_git20261222-r0",
+    "openssl-4.0-libssl 4.0.5_git20261222-r0",
     "pnpm-12 12.30.1-r0",
     "yarn 1.22.22-r9"
   ]
