@@ -93,8 +93,8 @@ nodejs-22-dev aarch64 node-gyp 13.2.0-r1
 nodejs-22-dev aarch64 nodejs-26 26.15.1-r0
 nodejs-22-dev aarch64 npm-12 12.2.3-r5
 nodejs-22-dev aarch64 openssf-compiler-options 20250904-r12
-nodejs-22-dev aarch64 openssl-4.0-libcrypto 4.0.4-r6
-nodejs-22-dev aarch64 openssl-4.0-libssl 4.0.4-r6
+nodejs-22-dev aarch64 openssl-4.0-libcrypto 4.0.5_git20261222-r0
+nodejs-22-dev aarch64 openssl-4.0-libssl 4.0.5_git20261222-r0
 nodejs-22-dev aarch64 openssl-provider-legacy-allowed 4.1.1-r1
 nodejs-22-dev aarch64 pkgconf 3.0.11-r1
 nodejs-22-dev aarch64 pnpm-12 12.30.1-r0
@@ -179,8 +179,8 @@ nodejs-22-dev x86_64 node-gyp 13.2.0-r1
 nodejs-22-dev x86_64 nodejs-26 26.15.1-r0
 nodejs-22-dev x86_64 npm-12 12.2.3-r5
 nodejs-22-dev x86_64 openssf-compiler-options 20250904-r12
-nodejs-22-dev x86_64 openssl-4.0-libcrypto 4.0.4-r6
-nodejs-22-dev x86_64 openssl-4.0-libssl 4.0.4-r6
+nodejs-22-dev x86_64 openssl-4.0-libcrypto 4.0.5_git20261222-r0
+nodejs-22-dev x86_64 openssl-4.0-libssl 4.0.5_git20261222-r0
 nodejs-22-dev x86_64 openssl-provider-legacy-allowed 4.1.1-r1
 nodejs-22-dev x86_64 pkgconf 3.0.11-r1
 nodejs-22-dev x86_64 pnpm-12 12.30.1-r0
@@ -291,8 +291,8 @@ nodejs-24-dev aarch64 node-gyp 13.2.0-r1
 nodejs-24-dev aarch64 nodejs-26 26.15.1-r0
 nodejs-24-dev aarch64 npm-12 12.2.3-r5
 nodejs-24-dev aarch64 openssf-compiler-options 20250904-r12
-nodejs-24-dev aarch64 openssl-4.0-libcrypto 4.0.4-r6
-nodejs-24-dev aarch64 openssl-4.0-libssl 4.0.4-r6
+nodejs-24-dev aarch64 openssl-4.0-libcrypto 4.0.5_git20261222-r0
+nodejs-24-dev aarch64 openssl-4.0-libssl 4.0.5_git20261222-r0
 nodejs-24-dev aarch64 openssl-provider-legacy-allowed 4.1.1-r1
 nodejs-24-dev aarch64 pkgconf 3.0.11-r1
 nodejs-24-dev aarch64 pnpm-12 12.30.1-r0
@@ -377,8 +377,8 @@ nodejs-24-dev x86_64 node-gyp 13.2.0-r1
 nodejs-24-dev x86_64 nodejs-26 26.15.1-r0
 nodejs-24-dev x86_64 npm-12 12.2.3-r5
 nodejs-24-dev x86_64 openssf-compiler-options 20250904-r12
-nodejs-24-dev x86_64 openssl-4.0-libcrypto 4.0.4-r6
-nodejs-24-dev x86_64 openssl-4.0-libssl 4.0.4-r6
+nodejs-24-dev x86_64 openssl-4.0-libcrypto 4.0.5_git20261222-r0
+nodejs-24-dev x86_64 openssl-4.0-libssl 4.0.5_git20261222-r0
 nodejs-24-dev x86_64 openssl-provider-legacy-allowed 4.1.1-r1
 nodejs-24-dev x86_64 pkgconf 3.0.11-r1
 nodejs-24-dev x86_64 pnpm-12 12.30.1-r0
@@ -419,8 +419,8 @@ nodejs-26 aarch64 libxcrypt 4.5.2-r8
 nodejs-26 aarch64 ncurses 6.6.20261219-r0
 nodejs-26 aarch64 ncurses-terminfo-base 6.6.20261219-r0
 nodejs-26 aarch64 nodejs-26 26.15.1-r0
-nodejs-26 aarch64 openssl-4.0-libcrypto 4.0.4-r6
-nodejs-26 aarch64 openssl-4.0-libssl 4.0.4-r6
+nodejs-26 aarch64 openssl-4.0-libcrypto 4.0.5_git20261222-r0
+nodejs-26 aarch64 openssl-4.0-libssl 4.0.5_git20261222-r0
 nodejs-26 aarch64 openssl-provider-legacy-allowed 4.1.1-r1
 nodejs-26 aarch64 tzdata 2026f-r1
 nodejs-26 aarch64 wolfi-baselayout 20230201-r31
@@ -451,8 +451,8 @@ nodejs-26 x86_64 libxcrypt 4.5.2-r8
 nodejs-26 x86_64 ncurses 6.6.20261219-r0
 nodejs-26 x86_64 ncurses-terminfo-base 6.6.20261219-r0
 nodejs-26 x86_64 nodejs-26 26.15.1-r0
-nodejs-26 x86_64 openssl-4.0-libcrypto 4.0.4-r6
-nodejs-26 x86_64 openssl-4.0-libssl 4.0.4-r6
+nodejs-26 x86_64 openssl-4.0-libcrypto 4.0.5_git20261222-r0
+nodejs-26 x86_64 openssl-4.0-libssl 4.0.5_git20261222-r0
 nodejs-26 x86_64 openssl-provider-legacy-allowed 4.1.1-r1
 nodejs-26 x86_64 tzdata 2026f-r1
 nodejs-26 x86_64 wolfi-baselayout 20230201-r31
@@ -527,8 +527,8 @@ nodejs-26-dev aarch64 node-gyp 13.2.0-r1
 nodejs-26-dev aarch64 nodejs-26 26.15.1-r0
 nodejs-26-dev aarch64 npm-12 12.2.3-r5
 nodejs-26-dev aarch64 openssf-compiler-options 20250904-r12
-nodejs-26-dev aarch64 openssl-4.0-libcrypto 4.0.4-r6
-nodejs-26-dev aarch64 openssl-4.0-libssl 4.0.4-r6
+nodejs-26-dev aarch64 openssl-4.0-libcrypto 4.0.5_git20261222-r0
+nodejs-26-dev aarch64 openssl-4.0-libssl 4.0.5_git20261222-r0
 nodejs-26-dev aarch64 openssl-provider-legacy-allowed 4.1.1-r1
 nodejs-26-dev aarch64 pkgconf 3.0.11-r1
 nodejs-26-dev aarch64 pnpm-12 12.30.1-r0
@@ -613,8 +613,8 @@ nodejs-26-dev x86_64 node-gyp 13.2.0-r1
 nodejs-26-dev x86_64 nodejs-26 26.15.1-r0
 nodejs-26-dev x86_64 npm-12 12.2.3-r5
 nodejs-26-dev x86_64 openssf-compiler-options 20250904-r12
-nodejs-26-dev x86_64 openssl-4.0-libcrypto 4.0.4-r6
-nodejs-26-dev x86_64 openssl-4.0-libssl 4.0.4-r6
+nodejs-26-dev x86_64 openssl-4.0-libcrypto 4.0.5_git20261222-r0
+nodejs-26-dev x86_64 openssl-4.0-libssl 4.0.5_git20261222-r0
 nodejs-26-dev x86_64 openssl-provider-legacy-allowed 4.1.1-r1
 nodejs-26-dev x86_64 pkgconf 3.0.11-r1
 nodejs-26-dev x86_64 pnpm-12 12.30.1-r0
