@@ -1,0 +1,90 @@
+## `ghcr.io/pair-ai-platform/node:24.24.0-dev-20261224.850`
+
+Node.js 24.24.0 (dev). Index digest `sha256:196d50cb2bc79b211351e4e19031973a6f08b49aae63e925c5a697eb7a41e9c3`.
+Tags: `24.24.0-dev-20261224.850`, `24-dev`, `24.24-dev`, `24.24.0-dev`.
+
+### What changed
+
+| Package | From | To |
+| :--- | :--- | :--- |
+| `npm-12` | 12.2.3-r5 | 12.2.3-r6 |
+
+### SBOM and size
+
+| Architecture | Packages (SBOM) | Compressed | Installed |
+| :--- | :--- | :--- | :--- |
+| x86_64 | 82 | 305.5 MB | 824.6 MB |
+| aarch64 | 82 | 289.0 MB | 864.0 MB |
+
+Main components: `ca-certificates-bundle 20261118-r0`, `glibc-2.44 2.44-r39`, `glibc-2.44-dev 2.44-r39`, `glibc-2.44-iconv-common 2.44-r39`, `libstdc++ 16.2.0-r5`, `libstdc++-dev 16.2.0-r5`, `nodejs-24-upstream 24.24.0-r0`, `npm-12 12.2.3-r6`, `openssl-4.0-libcrypto 4.0.5_git20261222-r0`, `openssl-4.0-libssl 4.0.5_git20261222-r0`, `pnpm-12 12.30.1-r0`, `yarn 1.22.22-r9`.
+The SPDX SBOMs are attached to this release and to each image as signed attestations.
+
+### Scans
+
+| Architecture | Hardening profile, DISA GPOS SRG (applicable rules passed) | Not applicable | Vulnerabilities (C / H / M / L) |
+| :--- | :--- | :--- | :--- |
+| x86_64 | 85 / 91 (93.4%) | 107 | 0 / 24 / 11 / 2 |
+| aarch64 | 85 / 91 (93.4%) | 107 | 0 / 24 / 11 / 2 |
+
+### Vulnerabilities
+
+| ID | Severity | Package | Installed | Comes from | Fixed upstream in | Architectures |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| [CVE-2026-154739](https://nvd.nist.gov/vuln/detail/CVE-2026-154739) | High | `sqlite-libs` | 3.55.0-r0 | `sqlite-libs 3.55.0-r0` | no fix yet | x86_64, aarch64 |
+| [CVE-2026-154740](https://nvd.nist.gov/vuln/detail/CVE-2026-154740) | High | `sqlite-libs` | 3.55.0-r0 | `sqlite-libs 3.55.0-r0` | no fix yet | x86_64, aarch64 |
+| [GHSA-25mm-r35j-6hgm](https://github.com/advisories/GHSA-25mm-r35j-6hgm) | High | `tar` | 7.5.24 | `npm-12 12.2.3-r6` | 8.0.0 | x86_64, aarch64 |
+| [GHSA-343g-5v7x-x325](https://github.com/advisories/GHSA-343g-5v7x-x325) | High | `tar` | 7.5.24 | `npm-12 12.2.3-r6` | 8.0.0 | x86_64, aarch64 |
+| [GHSA-3wwj-8j6r-q339](https://github.com/advisories/GHSA-3wwj-8j6r-q339) | High | `tar` | 7.5.24 | `npm-12 12.2.3-r6` | 8.0.0 | x86_64, aarch64 |
+| [GHSA-4pf9-5fpx-xmr6](https://github.com/advisories/GHSA-4pf9-5fpx-xmr6) | High | `tar` | 7.5.24 | `npm-12 12.2.3-r6` | 8.0.0 | x86_64, aarch64 |
+| [GHSA-5qxq-cgm8-6j7r](https://github.com/advisories/GHSA-5qxq-cgm8-6j7r) | High | `tar` | 7.5.24 | `npm-12 12.2.3-r6` | 8.0.0 | x86_64, aarch64 |
+| [GHSA-6wwr-g865-f46r](https://github.com/advisories/GHSA-6wwr-g865-f46r) | High | `tar` | 7.5.24 | `npm-12 12.2.3-r6` | 8.0.0 | x86_64, aarch64 |
+| [GHSA-72fp-85cc-g945](https://github.com/advisories/GHSA-72fp-85cc-g945) | High | `tar` | 7.5.24 | `npm-12 12.2.3-r6` | 8.0.0 | x86_64, aarch64 |
+| [GHSA-7c32-79xj-j3jp](https://github.com/advisories/GHSA-7c32-79xj-j3jp) | High | `tar` | 7.5.24 | `npm-12 12.2.3-r6` | 8.0.2 | x86_64, aarch64 |
+| [GHSA-9239-v992-p74f](https://github.com/advisories/GHSA-9239-v992-p74f) | High | `tar` | 7.5.24 | `npm-12 12.2.3-r6` | 8.0.0 | x86_64, aarch64 |
+| [GHSA-98v3-7xjr-fg83](https://github.com/advisories/GHSA-98v3-7xjr-fg83) | High | `tar` | 7.5.24 | `npm-12 12.2.3-r6` | 8.0.0 | x86_64, aarch64 |
+| [GHSA-9hmx-4f52-v64x](https://github.com/advisories/GHSA-9hmx-4f52-v64x) | High | `tar` | 7.5.24 | `npm-12 12.2.3-r6` | 8.0.0 | x86_64, aarch64 |
+| [GHSA-fc4x-77cm-c82f](https://github.com/advisories/GHSA-fc4x-77cm-c82f) | High | `promzard` | 4.0.0 | `npm-12 12.2.3-r6` | no fix yet | x86_64, aarch64 |
+| [GHSA-ffhw-4r4q-5cwv](https://github.com/advisories/GHSA-ffhw-4r4q-5cwv) | High | `tar` | 7.5.24 | `npm-12 12.2.3-r6` | 8.0.0 | x86_64, aarch64 |
+| [GHSA-gvrf-jx37-rjv5](https://github.com/advisories/GHSA-gvrf-jx37-rjv5) | High | `tar` | 7.5.24 | `npm-12 12.2.3-r6` | 8.0.0 | x86_64, aarch64 |
+| [GHSA-hqgx-p3r3-2cfg](https://github.com/advisories/GHSA-hqgx-p3r3-2cfg) | High | `tar` | 7.5.24 | `npm-12 12.2.3-r6` | 8.0.0 | x86_64, aarch64 |
+| [GHSA-jmj2-9c5q-vw73](https://github.com/advisories/GHSA-jmj2-9c5q-vw73) | High | `tar` | 7.5.24 | `npm-12 12.2.3-r6` | 8.0.0 | x86_64, aarch64 |
+| [GHSA-mhqm-9wj8-w7r4](https://github.com/advisories/GHSA-mhqm-9wj8-w7r4) | High | `tar` | 7.5.24 | `npm-12 12.2.3-r6` | 8.0.0 | x86_64, aarch64 |
+| [GHSA-mpg7-vg3p-wc3m](https://github.com/advisories/GHSA-mpg7-vg3p-wc3m) | High | `tar` | 7.5.24 | `npm-12 12.2.3-r6` | 8.0.0 | x86_64, aarch64 |
+| [GHSA-qv2w-fc3h-pm27](https://github.com/advisories/GHSA-qv2w-fc3h-pm27) | High | `tar` | 7.5.24 | `npm-12 12.2.3-r6` | 8.0.0 | x86_64, aarch64 |
+| [GHSA-rgjp-p5j7-w36x](https://github.com/advisories/GHSA-rgjp-p5j7-w36x) | High | `tar` | 7.5.24 | `npm-12 12.2.3-r6` | 8.0.0 | x86_64, aarch64 |
+| [GHSA-wpwg-r92p-fjjh](https://github.com/advisories/GHSA-wpwg-r92p-fjjh) | High | `tar` | 7.5.24 | `npm-12 12.2.3-r6` | 8.0.0 | x86_64, aarch64 |
+| [GHSA-xm6h-2993-3ch9](https://github.com/advisories/GHSA-xm6h-2993-3ch9) | High | `tar` | 7.5.24 | `npm-12 12.2.3-r6` | 8.0.0 | x86_64, aarch64 |
+| [CVE-2025-15367](https://nvd.nist.gov/vuln/detail/CVE-2025-15367) | Medium | `python-3.13` | 3.13.18_git20261215-r0 | `python-3.13 3.13.18_git20261215-r0` | no fix yet | x86_64, aarch64 |
+| [CVE-2026-115559](https://nvd.nist.gov/vuln/detail/CVE-2026-115559) | Medium | `python-3.13` | 3.13.18_git20261215-r0 | `python-3.13 3.13.18_git20261215-r0` | no fix yet | x86_64, aarch64 |
+| [CVE-2026-115791](https://nvd.nist.gov/vuln/detail/CVE-2026-115791) | Medium | `python-3.13` | 3.13.18_git20261215-r0 | `python-3.13 3.13.18_git20261215-r0` | no fix yet | x86_64, aarch64 |
+| [CVE-2026-116566](https://nvd.nist.gov/vuln/detail/CVE-2026-116566) | Medium | `python-3.13` | 3.13.18_git20261215-r0 | `python-3.13 3.13.18_git20261215-r0` | no fix yet | x86_64, aarch64 |
+| [CVE-2026-124249](https://nvd.nist.gov/vuln/detail/CVE-2026-124249) | Medium | `python-3.13` | 3.13.18_git20261215-r0 | `python-3.13 3.13.18_git20261215-r0` | no fix yet | x86_64, aarch64 |
+| [CVE-2026-147483](https://nvd.nist.gov/vuln/detail/CVE-2026-147483) | Medium | `python-3.13` | 3.13.18_git20261215-r0 | `python-3.13 3.13.18_git20261215-r0` | no fix yet | x86_64, aarch64 |
+| [CVE-2026-152923](https://nvd.nist.gov/vuln/detail/CVE-2026-152923) | Medium | `sqlite-libs` | 3.55.0-r0 | `sqlite-libs 3.55.0-r0` | no fix yet | x86_64, aarch64 |
+| [CVE-2026-154741](https://nvd.nist.gov/vuln/detail/CVE-2026-154741) | Medium | `sqlite-libs` | 3.55.0-r0 | `sqlite-libs 3.55.0-r0` | no fix yet | x86_64, aarch64 |
+| [CVE-2026-154742](https://nvd.nist.gov/vuln/detail/CVE-2026-154742) | Medium | `sqlite-libs` | 3.55.0-r0 | `sqlite-libs 3.55.0-r0` | no fix yet | x86_64, aarch64 |
+| [GHSA-c38w-74pg-36hr](https://github.com/advisories/GHSA-c38w-74pg-36hr) | Medium | `rsa` | 0.9.10 | `pnpm-12 12.30.1-r0` | 0.10.0 | x86_64, aarch64 |
+| [GHSA-p96f-8xj2-g85p](https://github.com/advisories/GHSA-p96f-8xj2-g85p) | Medium | `tar` | 7.5.24 | `npm-12 12.2.3-r6` | 8.0.0 | x86_64, aarch64 |
+| [CVE-2026-103995](https://nvd.nist.gov/vuln/detail/CVE-2026-103995) | Low | `python-3.13` | 3.13.18_git20261215-r0 | `python-3.13 3.13.18_git20261215-r0` | no fix yet | x86_64, aarch64 |
+| [CVE-2026-16052](https://nvd.nist.gov/vuln/detail/CVE-2026-16052) | Low | `python-3.13` | 3.13.18_git20261215-r0 | `python-3.13 3.13.18_git20261215-r0` | no fix yet | x86_64, aarch64 |
+| [CVE-2026-19552](https://nvd.nist.gov/vuln/detail/CVE-2026-19552) | Negligible | `python-3.13` | 3.13.18_git20261215-r0 | `python-3.13 3.13.18_git20261215-r0` | no fix yet | x86_64, aarch64 |
+
+*Comes from* is the Wolfi package that brings the affected code into the image; a library bundled inside npm, for example, comes from the npm package. *Fixed upstream in* is the version of the affected code that fixes it; the image gets the fix when the package it comes from ships that version, and the next build after that publishes it.
+
+Hardening-profile rules not passed (x86_64):
+
+- `SV-203649r971535_rule`: The operating system must use mechanisms meeting the requirements of applicable federal laws, Executive orders, directives, policies, regulations, standards, and guidance for authentication to a cryptographic module.
+- `SV-203739r987791_rule`: The operating system must implement NSA-approved cryptography to protect classified information in accordance with applicable federal laws, Executive Orders, directives, policies, regulations, and standards.
+- `SV-203750r958912_rule`: The operating system must maintain the confidentiality and integrity of information during preparation for transmission.
+- `SV-203751r958914_rule`: The operating system must maintain the confidentiality and integrity of information during reception.
+- `SV-203776r959006_rule`: The operating system must implement NIST FIPS-validated cryptography for the following: to provision digital signatures, to generate cryptographic hashes, and to protect unclassified information requiring confidentiality and cryptographic protection in accordance with applicable federal laws, Executive Orders, directives, policies, regulations, and standards.
+- `SV-263659r982563_rule`: The operating system must include only approved trust anchors in trust stores or certificate stores managed by the organization.
+
+### Verify
+
+```sh
+cosign verify ghcr.io/pair-ai-platform/node:24.24.0-dev-20261224.850 \
+  --certificate-identity-regexp '^https://github.com/Pair-AI-Platform/node/.github/workflows/build.yml@' \
+  --certificate-oidc-issuer https://token.actions.githubusercontent.com
+gh attestation verify oci://ghcr.io/pair-ai-platform/node:24.24.0-dev-20261224.850 --repo Pair-AI-Platform/node
+```
