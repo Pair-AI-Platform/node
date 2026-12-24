@@ -91,7 +91,7 @@ nodejs-22-dev aarch64 nghttp3 1.20.0-r0
 nodejs-22-dev aarch64 ngtcp2 1.27.0-r0
 nodejs-22-dev aarch64 node-gyp 13.2.0-r1
 nodejs-22-dev aarch64 nodejs-26 26.15.1-r0
-nodejs-22-dev aarch64 npm-12 12.2.3-r5
+nodejs-22-dev aarch64 npm-12 12.2.3-r6
 nodejs-22-dev aarch64 openssf-compiler-options 20250904-r12
 nodejs-22-dev aarch64 openssl-4.0-libcrypto 4.0.5_git20261222-r0
 nodejs-22-dev aarch64 openssl-4.0-libssl 4.0.5_git20261222-r0
@@ -177,7 +177,7 @@ nodejs-22-dev x86_64 nghttp3 1.20.0-r0
 nodejs-22-dev x86_64 ngtcp2 1.27.0-r0
 nodejs-22-dev x86_64 node-gyp 13.2.0-r1
 nodejs-22-dev x86_64 nodejs-26 26.15.1-r0
-nodejs-22-dev x86_64 npm-12 12.2.3-r5
+nodejs-22-dev x86_64 npm-12 12.2.3-r6
 nodejs-22-dev x86_64 openssf-compiler-options 20250904-r12
 nodejs-22-dev x86_64 openssl-4.0-libcrypto 4.0.5_git20261222-r0
 nodejs-22-dev x86_64 openssl-4.0-libssl 4.0.5_git20261222-r0
@@ -289,7 +289,7 @@ nodejs-24-dev aarch64 nghttp3 1.20.0-r0
 nodejs-24-dev aarch64 ngtcp2 1.27.0-r0
 nodejs-24-dev aarch64 node-gyp 13.2.0-r1
 nodejs-24-dev aarch64 nodejs-26 26.15.1-r0
-nodejs-24-dev aarch64 npm-12 12.2.3-r5
+nodejs-24-dev aarch64 npm-12 12.2.3-r6
 nodejs-24-dev aarch64 openssf-compiler-options 20250904-r12
 nodejs-24-dev aarch64 openssl-4.0-libcrypto 4.0.5_git20261222-r0
 nodejs-24-dev aarch64 openssl-4.0-libssl 4.0.5_git20261222-r0
@@ -375,7 +375,7 @@ nodejs-24-dev x86_64 nghttp3 1.20.0-r0
 nodejs-24-dev x86_64 ngtcp2 1.27.0-r0
 nodejs-24-dev x86_64 node-gyp 13.2.0-r1
 nodejs-24-dev x86_64 nodejs-26 26.15.1-r0
-nodejs-24-dev x86_64 npm-12 12.2.3-r5
+nodejs-24-dev x86_64 npm-12 12.2.3-r6
 nodejs-24-dev x86_64 openssf-compiler-options 20250904-r12
 nodejs-24-dev x86_64 openssl-4.0-libcrypto 4.0.5_git20261222-r0
 nodejs-24-dev x86_64 openssl-4.0-libssl 4.0.5_git20261222-r0
@@ -525,7 +525,7 @@ nodejs-26-dev aarch64 nghttp3 1.20.0-r0
 nodejs-26-dev aarch64 ngtcp2 1.27.0-r0
 nodejs-26-dev aarch64 node-gyp 13.2.0-r1
 nodejs-26-dev aarch64 nodejs-26 26.15.1-r0
-nodejs-26-dev aarch64 npm-12 12.2.3-r5
+nodejs-26-dev aarch64 npm-12 12.2.3-r6
 nodejs-26-dev aarch64 openssf-compiler-options 20250904-r12
 nodejs-26-dev aarch64 openssl-4.0-libcrypto 4.0.5_git20261222-r0
 nodejs-26-dev aarch64 openssl-4.0-libssl 4.0.5_git20261222-r0
@@ -611,7 +611,7 @@ nodejs-26-dev x86_64 nghttp3 1.20.0-r0
 nodejs-26-dev x86_64 ngtcp2 1.27.0-r0
 nodejs-26-dev x86_64 node-gyp 13.2.0-r1
 nodejs-26-dev x86_64 nodejs-26 26.15.1-r0
-nodejs-26-dev x86_64 npm-12 12.2.3-r5
+nodejs-26-dev x86_64 npm-12 12.2.3-r6
 nodejs-26-dev x86_64 openssf-compiler-options 20250904-r12
 nodejs-26-dev x86_64 openssl-4.0-libcrypto 4.0.5_git20261222-r0
 nodejs-26-dev x86_64 openssl-4.0-libssl 4.0.5_git20261222-r0
