@@ -1,8 +1,8 @@
 {
   "family": "22-dev",
-  "release": "22.24.0-dev-20261225.862",
+  "release": "22.24.0-dev-20261225.869",
   "node": "22.24.0",
-  "digest": "sha256:03121b4cf4f16d3b28c4c291068dd99b6a1e656c94dd26a161ffe5b5f10c653e",
+  "digest": "sha256:c82aa3e58b9e092911ee3848bf9d8df35c2c2937e1a15be87bea759539fc6303",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,12 +53,12 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 320486456,
-      "installed": 863103902
+      "compressed": 320177617,
+      "installed": 862350238
     },
     "aarch64": {
-      "compressed": 303242147,
-      "installed": 904991717
+      "compressed": 303263698,
+      "installed": 904860645
     }
   },
   "key_packages": [
@@ -72,7 +72,7 @@
     "npm-12 12.2.3-r6",
     "openssl-4.0-libcrypto 4.0.5_git20261222-r0",
     "openssl-4.0-libssl 4.0.5_git20261222-r0",
-    "pnpm-12 12.31.0-r0",
+    "pnpm-12 12.31.0-r1",
     "yarn 1.22.22-r9"
   ]
 }
