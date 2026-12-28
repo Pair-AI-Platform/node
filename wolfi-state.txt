@@ -100,8 +100,8 @@ nodejs-22-dev aarch64 pkgconf 3.0.11-r1
 nodejs-22-dev aarch64 pnpm-12 12.31.0-r1
 nodejs-22-dev aarch64 posix-cc-wrappers 2-r11
 nodejs-22-dev aarch64 py3-pip-wheel 26.3.1-r0
-nodejs-22-dev aarch64 python-3.13 3.13.18_git20261215-r0
-nodejs-22-dev aarch64 python-3.13-base 3.13.18_git20261215-r0
+nodejs-22-dev aarch64 python-3.13 3.13.18_git20261228-r0
+nodejs-22-dev aarch64 python-3.13-base 3.13.18_git20261228-r0
 nodejs-22-dev aarch64 readline 8.3-r4
 nodejs-22-dev aarch64 sqlite-libs 3.55.0-r0
 nodejs-22-dev aarch64 tzdata 2026f-r1
@@ -186,8 +186,8 @@ nodejs-22-dev x86_64 pkgconf 3.0.11-r1
 nodejs-22-dev x86_64 pnpm-12 12.31.0-r1
 nodejs-22-dev x86_64 posix-cc-wrappers 2-r11
 nodejs-22-dev x86_64 py3-pip-wheel 26.3.1-r0
-nodejs-22-dev x86_64 python-3.13 3.13.18_git20261215-r0
-nodejs-22-dev x86_64 python-3.13-base 3.13.18_git20261215-r0
+nodejs-22-dev x86_64 python-3.13 3.13.18_git20261228-r0
+nodejs-22-dev x86_64 python-3.13-base 3.13.18_git20261228-r0
 nodejs-22-dev x86_64 readline 8.3-r4
 nodejs-22-dev x86_64 sqlite-libs 3.55.0-r0
 nodejs-22-dev x86_64 tzdata 2026f-r1
@@ -298,8 +298,8 @@ nodejs-24-dev aarch64 pkgconf 3.0.11-r1
 nodejs-24-dev aarch64 pnpm-12 12.31.0-r1
 nodejs-24-dev aarch64 posix-cc-wrappers 2-r11
 nodejs-24-dev aarch64 py3-pip-wheel 26.3.1-r0
-nodejs-24-dev aarch64 python-3.13 3.13.18_git20261215-r0
-nodejs-24-dev aarch64 python-3.13-base 3.13.18_git20261215-r0
+nodejs-24-dev aarch64 python-3.13 3.13.18_git20261228-r0
+nodejs-24-dev aarch64 python-3.13-base 3.13.18_git20261228-r0
 nodejs-24-dev aarch64 readline 8.3-r4
 nodejs-24-dev aarch64 sqlite-libs 3.55.0-r0
 nodejs-24-dev aarch64 tzdata 2026f-r1
@@ -384,8 +384,8 @@ nodejs-24-dev x86_64 pkgconf 3.0.11-r1
 nodejs-24-dev x86_64 pnpm-12 12.31.0-r1
 nodejs-24-dev x86_64 posix-cc-wrappers 2-r11
 nodejs-24-dev x86_64 py3-pip-wheel 26.3.1-r0
-nodejs-24-dev x86_64 python-3.13 3.13.18_git20261215-r0
-nodejs-24-dev x86_64 python-3.13-base 3.13.18_git20261215-r0
+nodejs-24-dev x86_64 python-3.13 3.13.18_git20261228-r0
+nodejs-24-dev x86_64 python-3.13-base 3.13.18_git20261228-r0
 nodejs-24-dev x86_64 readline 8.3-r4
 nodejs-24-dev x86_64 sqlite-libs 3.55.0-r0
 nodejs-24-dev x86_64 tzdata 2026f-r1
@@ -534,8 +534,8 @@ nodejs-26-dev aarch64 pkgconf 3.0.11-r1
 nodejs-26-dev aarch64 pnpm-12 12.31.0-r1
 nodejs-26-dev aarch64 posix-cc-wrappers 2-r11
 nodejs-26-dev aarch64 py3-pip-wheel 26.3.1-r0
-nodejs-26-dev aarch64 python-3.13 3.13.18_git20261215-r0
-nodejs-26-dev aarch64 python-3.13-base 3.13.18_git20261215-r0
+nodejs-26-dev aarch64 python-3.13 3.13.18_git20261228-r0
+nodejs-26-dev aarch64 python-3.13-base 3.13.18_git20261228-r0
 nodejs-26-dev aarch64 readline 8.3-r4
 nodejs-26-dev aarch64 sqlite-libs 3.55.0-r0
 nodejs-26-dev aarch64 tzdata 2026f-r1
@@ -620,8 +620,8 @@ nodejs-26-dev x86_64 pkgconf 3.0.11-r1
 nodejs-26-dev x86_64 pnpm-12 12.31.0-r1
 nodejs-26-dev x86_64 posix-cc-wrappers 2-r11
 nodejs-26-dev x86_64 py3-pip-wheel 26.3.1-r0
-nodejs-26-dev x86_64 python-3.13 3.13.18_git20261215-r0
-nodejs-26-dev x86_64 python-3.13-base 3.13.18_git20261215-r0
+nodejs-26-dev x86_64 python-3.13 3.13.18_git20261228-r0
+nodejs-26-dev x86_64 python-3.13-base 3.13.18_git20261228-r0
 nodejs-26-dev x86_64 readline 8.3-r4
 nodejs-26-dev x86_64 sqlite-libs 3.55.0-r0
 nodejs-26-dev x86_64 tzdata 2026f-r1
