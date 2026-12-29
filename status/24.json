@@ -1,8 +1,8 @@
 {
   "family": "24",
-  "release": "24.24.0-20261229.914",
+  "release": "24.24.0-20261229.918",
   "node": "24.24.0",
-  "digest": "sha256:2547d6dc0790d7f8ce7cef9f525decbfc770aa227e02e60b459269eea286742b",
+  "digest": "sha256:909251fedfeb6af4f0d4308f04746d8f9ba563cfe1232c27d04377184c449b3b",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,17 +53,17 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 66098985,
-      "installed": 205099087
+      "compressed": 66099010,
+      "installed": 205099039
     },
     "aarch64": {
-      "compressed": 64672755,
-      "installed": 201444940
+      "compressed": 64673301,
+      "installed": 201444844
     }
   },
   "key_packages": [
     "ca-certificates-bundle 20261118-r0",
-    "glibc-2.44 2.44-r39",
+    "glibc-2.44 2.44-r40",
     "libstdc++ 16.2.0-r5",
     "nodejs-24-upstream 24.24.0-r0"
   ]

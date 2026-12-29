@@ -1,8 +1,8 @@
 {
   "family": "24-dev",
-  "release": "24.24.0-dev-20261229.914",
+  "release": "24.24.0-dev-20261229.918",
   "node": "24.24.0",
-  "digest": "sha256:6a618501371064c236c68b5d8414df90ed3852a657e5d67eb3ebdd93cb175875",
+  "digest": "sha256:32aa2f1c40c335196c2091c3f94304e4129481aa28f7ad1ea5a30aaa21a1b471",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,19 +53,19 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 321475317,
-      "installed": 866618072
+      "compressed": 321514111,
+      "installed": 866615848
     },
     "aarch64": {
-      "compressed": 304305345,
-      "installed": 908217649
+      "compressed": 304290800,
+      "installed": 908214969
     }
   },
   "key_packages": [
     "ca-certificates-bundle 20261118-r0",
-    "glibc-2.44 2.44-r39",
-    "glibc-2.44-dev 2.44-r39",
-    "glibc-2.44-iconv-common 2.44-r39",
+    "glibc-2.44 2.44-r40",
+    "glibc-2.44-dev 2.44-r40",
+    "glibc-2.44-iconv-common 2.44-r40",
     "libstdc++ 16.2.0-r5",
     "libstdc++-dev 16.2.0-r5",
     "nodejs-24-upstream 24.24.0-r0",
