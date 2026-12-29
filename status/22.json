@@ -1,8 +1,8 @@
 {
   "family": "22",
-  "release": "22.24.0-20261229.926",
+  "release": "22.24.0-20261229.928",
   "node": "22.24.0",
-  "digest": "sha256:d660c31bfd0149a5896ef62ba560b400ff07137ab1536692e9b8d3d8ff8748a3",
+  "digest": "sha256:003df3a419cf6acd96491d690d696c93e0d268ec620d337244aa5e6e647a6921",
   "stig": {
     "x86_64": {
       "counts": {
@@ -53,17 +53,17 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 64777748,
+      "compressed": 64777765,
       "installed": 200829037
     },
     "aarch64": {
-      "compressed": 63544788,
+      "compressed": 63544802,
       "installed": 198084552
     }
   },
   "key_packages": [
     "ca-certificates-bundle 20261118-r0",
-    "glibc-2.44 2.44-r40",
+    "glibc-2.44 2.44-r41",
     "libstdc++ 16.2.0-r5",
     "nodejs-22-upstream 22.24.0-r0"
   ]
