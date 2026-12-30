@@ -67,7 +67,7 @@ nodejs-22-dev aarch64 libidn2 2.3.8-r13
 nodejs-22-dev aarch64 libldap-2.7 2.7.2-r2
 nodejs-22-dev aarch64 libnghttp2-14 1.72.0-r0
 nodejs-22-dev aarch64 libpcre2-8-0 10.50-r0
-nodejs-22-dev aarch64 libpkgconf8 3.0.11-r1
+nodejs-22-dev aarch64 libpkgconf8 3.0.12-r0
 nodejs-22-dev aarch64 libpsl 0.23.3-r5
 nodejs-22-dev aarch64 libquadmath 16.2.0-r5
 nodejs-22-dev aarch64 libstdc++ 16.2.0-r5
@@ -96,7 +96,7 @@ nodejs-22-dev aarch64 openssf-compiler-options 20250904-r12
 nodejs-22-dev aarch64 openssl-4.0-libcrypto 4.0.5_git20261229-r0
 nodejs-22-dev aarch64 openssl-4.0-libssl 4.0.5_git20261229-r0
 nodejs-22-dev aarch64 openssl-provider-legacy-allowed 4.1.1-r1
-nodejs-22-dev aarch64 pkgconf 3.0.11-r1
+nodejs-22-dev aarch64 pkgconf 3.0.12-r0
 nodejs-22-dev aarch64 pnpm-12 12.31.0-r1
 nodejs-22-dev aarch64 posix-cc-wrappers 2-r11
 nodejs-22-dev aarch64 py3-pip-wheel 26.3.1-r0
@@ -153,7 +153,7 @@ nodejs-22-dev x86_64 libidn2 2.3.8-r13
 nodejs-22-dev x86_64 libldap-2.7 2.7.2-r2
 nodejs-22-dev x86_64 libnghttp2-14 1.72.0-r0
 nodejs-22-dev x86_64 libpcre2-8-0 10.50-r0
-nodejs-22-dev x86_64 libpkgconf8 3.0.11-r1
+nodejs-22-dev x86_64 libpkgconf8 3.0.12-r0
 nodejs-22-dev x86_64 libpsl 0.23.3-r5
 nodejs-22-dev x86_64 libquadmath 16.2.0-r5
 nodejs-22-dev x86_64 libstdc++ 16.2.0-r5
@@ -182,7 +182,7 @@ nodejs-22-dev x86_64 openssf-compiler-options 20250904-r12
 nodejs-22-dev x86_64 openssl-4.0-libcrypto 4.0.5_git20261229-r0
 nodejs-22-dev x86_64 openssl-4.0-libssl 4.0.5_git20261229-r0
 nodejs-22-dev x86_64 openssl-provider-legacy-allowed 4.1.1-r1
-nodejs-22-dev x86_64 pkgconf 3.0.11-r1
+nodejs-22-dev x86_64 pkgconf 3.0.12-r0
 nodejs-22-dev x86_64 pnpm-12 12.31.0-r1
 nodejs-22-dev x86_64 posix-cc-wrappers 2-r11
 nodejs-22-dev x86_64 py3-pip-wheel 26.3.1-r0
@@ -265,7 +265,7 @@ nodejs-24-dev aarch64 libidn2 2.3.8-r13
 nodejs-24-dev aarch64 libldap-2.7 2.7.2-r2
 nodejs-24-dev aarch64 libnghttp2-14 1.72.0-r0
 nodejs-24-dev aarch64 libpcre2-8-0 10.50-r0
-nodejs-24-dev aarch64 libpkgconf8 3.0.11-r1
+nodejs-24-dev aarch64 libpkgconf8 3.0.12-r0
 nodejs-24-dev aarch64 libpsl 0.23.3-r5
 nodejs-24-dev aarch64 libquadmath 16.2.0-r5
 nodejs-24-dev aarch64 libstdc++ 16.2.0-r5
@@ -294,7 +294,7 @@ nodejs-24-dev aarch64 openssf-compiler-options 20250904-r12
 nodejs-24-dev aarch64 openssl-4.0-libcrypto 4.0.5_git20261229-r0
 nodejs-24-dev aarch64 openssl-4.0-libssl 4.0.5_git20261229-r0
 nodejs-24-dev aarch64 openssl-provider-legacy-allowed 4.1.1-r1
-nodejs-24-dev aarch64 pkgconf 3.0.11-r1
+nodejs-24-dev aarch64 pkgconf 3.0.12-r0
 nodejs-24-dev aarch64 pnpm-12 12.31.0-r1
 nodejs-24-dev aarch64 posix-cc-wrappers 2-r11
 nodejs-24-dev aarch64 py3-pip-wheel 26.3.1-r0
@@ -351,7 +351,7 @@ nodejs-24-dev x86_64 libidn2 2.3.8-r13
 nodejs-24-dev x86_64 libldap-2.7 2.7.2-r2
 nodejs-24-dev x86_64 libnghttp2-14 1.72.0-r0
 nodejs-24-dev x86_64 libpcre2-8-0 10.50-r0
-nodejs-24-dev x86_64 libpkgconf8 3.0.11-r1
+nodejs-24-dev x86_64 libpkgconf8 3.0.12-r0
 nodejs-24-dev x86_64 libpsl 0.23.3-r5
 nodejs-24-dev x86_64 libquadmath 16.2.0-r5
 nodejs-24-dev x86_64 libstdc++ 16.2.0-r5
@@ -380,7 +380,7 @@ nodejs-24-dev x86_64 openssf-compiler-options 20250904-r12
 nodejs-24-dev x86_64 openssl-4.0-libcrypto 4.0.5_git20261229-r0
 nodejs-24-dev x86_64 openssl-4.0-libssl 4.0.5_git20261229-r0
 nodejs-24-dev x86_64 openssl-provider-legacy-allowed 4.1.1-r1
-nodejs-24-dev x86_64 pkgconf 3.0.11-r1
+nodejs-24-dev x86_64 pkgconf 3.0.12-r0
 nodejs-24-dev x86_64 pnpm-12 12.31.0-r1
 nodejs-24-dev x86_64 posix-cc-wrappers 2-r11
 nodejs-24-dev x86_64 py3-pip-wheel 26.3.1-r0
@@ -501,7 +501,7 @@ nodejs-26-dev aarch64 libidn2 2.3.8-r13
 nodejs-26-dev aarch64 libldap-2.7 2.7.2-r2
 nodejs-26-dev aarch64 libnghttp2-14 1.72.0-r0
 nodejs-26-dev aarch64 libpcre2-8-0 10.50-r0
-nodejs-26-dev aarch64 libpkgconf8 3.0.11-r1
+nodejs-26-dev aarch64 libpkgconf8 3.0.12-r0
 nodejs-26-dev aarch64 libpsl 0.23.3-r5
 nodejs-26-dev aarch64 libquadmath 16.2.0-r5
 nodejs-26-dev aarch64 libstdc++ 16.2.0-r5
@@ -530,7 +530,7 @@ nodejs-26-dev aarch64 openssf-compiler-options 20250904-r12
 nodejs-26-dev aarch64 openssl-4.0-libcrypto 4.0.5_git20261229-r0
 nodejs-26-dev aarch64 openssl-4.0-libssl 4.0.5_git20261229-r0
 nodejs-26-dev aarch64 openssl-provider-legacy-allowed 4.1.1-r1
-nodejs-26-dev aarch64 pkgconf 3.0.11-r1
+nodejs-26-dev aarch64 pkgconf 3.0.12-r0
 nodejs-26-dev aarch64 pnpm-12 12.31.0-r1
 nodejs-26-dev aarch64 posix-cc-wrappers 2-r11
 nodejs-26-dev aarch64 py3-pip-wheel 26.3.1-r0
@@ -587,7 +587,7 @@ nodejs-26-dev x86_64 libidn2 2.3.8-r13
 nodejs-26-dev x86_64 libldap-2.7 2.7.2-r2
 nodejs-26-dev x86_64 libnghttp2-14 1.72.0-r0
 nodejs-26-dev x86_64 libpcre2-8-0 10.50-r0
-nodejs-26-dev x86_64 libpkgconf8 3.0.11-r1
+nodejs-26-dev x86_64 libpkgconf8 3.0.12-r0
 nodejs-26-dev x86_64 libpsl 0.23.3-r5
 nodejs-26-dev x86_64 libquadmath 16.2.0-r5
 nodejs-26-dev x86_64 libstdc++ 16.2.0-r5
@@ -616,7 +616,7 @@ nodejs-26-dev x86_64 openssf-compiler-options 20250904-r12
 nodejs-26-dev x86_64 openssl-4.0-libcrypto 4.0.5_git20261229-r0
 nodejs-26-dev x86_64 openssl-4.0-libssl 4.0.5_git20261229-r0
 nodejs-26-dev x86_64 openssl-provider-legacy-allowed 4.1.1-r1
-nodejs-26-dev x86_64 pkgconf 3.0.11-r1
+nodejs-26-dev x86_64 pkgconf 3.0.12-r0
 nodejs-26-dev x86_64 pnpm-12 12.31.0-r1
 nodejs-26-dev x86_64 posix-cc-wrappers 2-r11
 nodejs-26-dev x86_64 py3-pip-wheel 26.3.1-r0
