@@ -1,8 +1,8 @@
 {
   "family": "22-dev",
-  "release": "22.24.0-dev-20270101.965",
+  "release": "22.24.0-dev-20270101.970",
   "node": "22.24.0",
-  "digest": "sha256:b8e10cce96588b7eb39e5eef69ab0b95a01d57cc71e12542e46df30c8fa97f38",
+  "digest": "sha256:3352a0004c2cc1461719ab2f2266c7fc6a10d5a5610d10aa3d28f5ac66cabde6",
   "stig": {
     "x86_64": {
       "counts": {
@@ -27,7 +27,7 @@
     "x86_64": {
       "Critical": 0,
       "High": 25,
-      "Medium": 25,
+      "Medium": 23,
       "Low": 9,
       "Negligible": 1,
       "Unknown": 0
@@ -35,7 +35,7 @@
     "aarch64": {
       "Critical": 0,
       "High": 25,
-      "Medium": 25,
+      "Medium": 23,
       "Low": 9,
       "Negligible": 1,
       "Unknown": 0
@@ -53,12 +53,12 @@
   },
   "size": {
     "x86_64": {
-      "compressed": 320042788,
-      "installed": 861195391
+      "compressed": 320016355,
+      "installed": 861202381
     },
     "aarch64": {
-      "compressed": 302957199,
-      "installed": 903728985
+      "compressed": 302956986,
+      "installed": 903735975
     }
   },
   "key_packages": [
@@ -69,7 +69,7 @@
     "libstdc++ 16.2.0-r6",
     "libstdc++-dev 16.2.0-r6",
     "nodejs-22-upstream 22.24.0-r0",
-    "npm-12 12.2.3-r6",
+    "npm-12 12.2.3-r7",
     "openssl-4.0-libcrypto 4.0.5_git20261229-r0",
     "openssl-4.0-libssl 4.0.5_git20261229-r0",
     "pnpm-12 12.31.0-r1",
