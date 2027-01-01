@@ -1,8 +1,8 @@
 {
   "family": "22-dev",
-  "release": "22.24.0-dev-20261231.959",
+  "release": "22.24.0-dev-20270101.962",
   "node": "22.24.0",
-  "digest": "sha256:4e05ffb535c30fde636a5b50a4d04107e2a835e24afbf0be139014b67107d7e6",
+  "digest": "sha256:02f771ecef6be85f915209383aa31e226c99301cd5fd962e10e12febd1cadf3a",
   "stig": {
     "x86_64": {
       "counts": {
@@ -44,21 +44,21 @@
   "sbom": {
     "x86_64": {
       "packages": 82,
-      "spdx_packages": 1070
+      "spdx_packages": 1056
     },
     "aarch64": {
       "packages": 82,
-      "spdx_packages": 1069
+      "spdx_packages": 1055
     }
   },
   "size": {
     "x86_64": {
-      "compressed": 319960904,
-      "installed": 861207835
+      "compressed": 320042788,
+      "installed": 861195391
     },
     "aarch64": {
-      "compressed": 302941103,
-      "installed": 903705444
+      "compressed": 302957202,
+      "installed": 903728985
     }
   },
   "key_packages": [
@@ -66,8 +66,8 @@
     "glibc-2.44 2.44-r43",
     "glibc-2.44-dev 2.44-r43",
     "glibc-2.44-iconv-common 2.44-r43",
-    "libstdc++ 16.2.0-r5",
-    "libstdc++-dev 16.2.0-r5",
+    "libstdc++ 16.2.0-r6",
+    "libstdc++-dev 16.2.0-r6",
     "nodejs-22-upstream 22.24.0-r0",
     "npm-12 12.2.3-r6",
     "openssl-4.0-libcrypto 4.0.5_git20261229-r0",
